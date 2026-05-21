@@ -1,0 +1,4 @@
+../Core/Src/main.c:49:6:Clock_Init_64MHz	3
+../Core/Src/main.c:68:6:I2C_FastMode_Config	1
+../Core/Src/main.c:85:13:update_oled_display	8
+../Core/Src/main.c:122:5:main	63

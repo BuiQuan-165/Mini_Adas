@@ -1,0 +1,3 @@
+../Core/Src/io_device.c:3:6:io_init	1
+../Core/Src/io_device.c:22:6:led_set	4
+../Core/Src/io_device.c:30:6:buzzer_set	2

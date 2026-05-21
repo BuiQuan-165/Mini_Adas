@@ -1,0 +1,2116 @@
+Archive member included to satisfy reference by file (symbol)
+
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o (exit)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o) (__stdio_exit_handler)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o) (_fwalk_sglue)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o) (__sread)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o (memset)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o) (_close_r)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o) (errno)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o) (_impure_ptr)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o) (_lseek_r)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o) (_read_r)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o) (_write_r)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-errno.o)
+                              ./Core/Src/syscalls.o (__errno)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o (__libc_init_array)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o) (__retarget_lock_init_recursive)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o) (_free_r)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o) (_malloc_r)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o) (__malloc_lock)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o) (_fflush_r)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+                              E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o) (_sbrk_r)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_mulsf3.o)
+                              ./Core/Src/mpu6500.o (__aeabi_fmul)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
+                              ./Core/Src/mpu6500.o (__aeabi_fsub)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
+                              ./Core/Src/main.o (__aeabi_fdiv)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
+                              ./Core/Src/main.o (__aeabi_fcmplt)
+E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixsfsi.o)
+                              ./Core/Src/main.o (__aeabi_f2iz)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crti.o
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crti.o
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crti.o
+ .data          0x00000000        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+ .rodata        0x00000000       0x24 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+ .text          0x00000000       0x7c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .ARM.extab     0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .ARM.exidx     0x00000000       0x10 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .ARM.attributes
+                0x00000000       0x1b E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/delay.o
+ .text          0x00000000        0x0 ./Core/Src/delay.o
+ .data          0x00000000        0x0 ./Core/Src/delay.o
+ .bss           0x00000000        0x0 ./Core/Src/delay.o
+ .group         0x00000000        0xc ./Core/Src/encoder.o
+ .group         0x00000000        0xc ./Core/Src/encoder.o
+ .group         0x00000000        0xc ./Core/Src/encoder.o
+ .group         0x00000000        0xc ./Core/Src/encoder.o
+ .group         0x00000000        0xc ./Core/Src/encoder.o
+ .group         0x00000000        0xc ./Core/Src/encoder.o
+ .group         0x00000000        0xc ./Core/Src/encoder.o
+ .group         0x00000000        0xc ./Core/Src/encoder.o
+ .group         0x00000000        0xc ./Core/Src/encoder.o
+ .group         0x00000000        0xc ./Core/Src/encoder.o
+ .group         0x00000000        0xc ./Core/Src/encoder.o
+ .group         0x00000000        0xc ./Core/Src/encoder.o
+ .group         0x00000000        0xc ./Core/Src/encoder.o
+ .group         0x00000000        0xc ./Core/Src/encoder.o
+ .group         0x00000000        0xc ./Core/Src/encoder.o
+ .text          0x00000000        0x0 ./Core/Src/encoder.o
+ .data          0x00000000        0x0 ./Core/Src/encoder.o
+ .bss           0x00000000        0x0 ./Core/Src/encoder.o
+ .text.encoder_reset
+                0x00000000       0x34 ./Core/Src/encoder.o
+ .debug_macro   0x00000000      0xacc ./Core/Src/encoder.o
+ .debug_macro   0x00000000       0x2e ./Core/Src/encoder.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/encoder.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/encoder.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/encoder.o
+ .debug_macro   0x00000000       0x51 ./Core/Src/encoder.o
+ .debug_macro   0x00000000      0x103 ./Core/Src/encoder.o
+ .debug_macro   0x00000000       0x6a ./Core/Src/encoder.o
+ .debug_macro   0x00000000      0x1df ./Core/Src/encoder.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/encoder.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/encoder.o
+ .debug_macro   0x00000000       0xbd ./Core/Src/encoder.o
+ .debug_macro   0x00000000      0xd23 ./Core/Src/encoder.o
+ .debug_macro   0x00000000     0xe09e ./Core/Src/encoder.o
+ .debug_macro   0x00000000       0x6d ./Core/Src/encoder.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/hc05.o
+ .text          0x00000000        0x0 ./Core/Src/hc05.o
+ .data          0x00000000        0x0 ./Core/Src/hc05.o
+ .bss           0x00000000        0x0 ./Core/Src/hc05.o
+ .debug_macro   0x00000000      0xacc ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x2e ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x51 ./Core/Src/hc05.o
+ .debug_macro   0x00000000      0x103 ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x6a ./Core/Src/hc05.o
+ .debug_macro   0x00000000      0x1df ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0xbd ./Core/Src/hc05.o
+ .debug_macro   0x00000000      0xd23 ./Core/Src/hc05.o
+ .debug_macro   0x00000000     0xe09e ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x6d ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x61 ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x24 ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x43 ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/hc05.o
+ .debug_macro   0x00000000      0x190 ./Core/Src/hc05.o
+ .debug_macro   0x00000000      0x370 ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x4a ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x58 ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/hc05.o
+ .debug_macro   0x00000000      0x185 ./Core/Src/hc05.o
+ .debug_macro   0x00000000      0x19b ./Core/Src/hc05.o
+ .debug_macro   0x00000000       0x94 ./Core/Src/hc05.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/i2c.o
+ .text          0x00000000        0x0 ./Core/Src/i2c.o
+ .data          0x00000000        0x0 ./Core/Src/i2c.o
+ .bss           0x00000000        0x0 ./Core/Src/i2c.o
+ .debug_macro   0x00000000      0xacc ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x2e ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x51 ./Core/Src/i2c.o
+ .debug_macro   0x00000000      0x103 ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x6a ./Core/Src/i2c.o
+ .debug_macro   0x00000000      0x1df ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0xbd ./Core/Src/i2c.o
+ .debug_macro   0x00000000      0xd23 ./Core/Src/i2c.o
+ .debug_macro   0x00000000     0xe09e ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x6d ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x61 ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x24 ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x43 ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/i2c.o
+ .debug_macro   0x00000000      0x190 ./Core/Src/i2c.o
+ .debug_macro   0x00000000      0x370 ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x4a ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x58 ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/i2c.o
+ .debug_macro   0x00000000      0x185 ./Core/Src/i2c.o
+ .debug_macro   0x00000000      0x19b ./Core/Src/i2c.o
+ .debug_macro   0x00000000       0x94 ./Core/Src/i2c.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/io_device.o
+ .text          0x00000000        0x0 ./Core/Src/io_device.o
+ .data          0x00000000        0x0 ./Core/Src/io_device.o
+ .bss           0x00000000        0x0 ./Core/Src/io_device.o
+ .debug_macro   0x00000000      0xacc ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x2e ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x51 ./Core/Src/io_device.o
+ .debug_macro   0x00000000      0x103 ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x6a ./Core/Src/io_device.o
+ .debug_macro   0x00000000      0x1df ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0xbd ./Core/Src/io_device.o
+ .debug_macro   0x00000000      0xd23 ./Core/Src/io_device.o
+ .debug_macro   0x00000000     0xe09e ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x6d ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x61 ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x24 ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x43 ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/io_device.o
+ .debug_macro   0x00000000      0x190 ./Core/Src/io_device.o
+ .debug_macro   0x00000000      0x370 ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x4a ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x58 ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/io_device.o
+ .debug_macro   0x00000000      0x185 ./Core/Src/io_device.o
+ .debug_macro   0x00000000      0x19b ./Core/Src/io_device.o
+ .debug_macro   0x00000000       0x94 ./Core/Src/io_device.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/main.o
+ .text          0x00000000        0x0 ./Core/Src/main.o
+ .data          0x00000000        0x0 ./Core/Src/main.o
+ .bss           0x00000000        0x0 ./Core/Src/main.o
+ .debug_macro   0x00000000      0xacc ./Core/Src/main.o
+ .debug_macro   0x00000000       0x2e ./Core/Src/main.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/main.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/main.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/main.o
+ .debug_macro   0x00000000       0x51 ./Core/Src/main.o
+ .debug_macro   0x00000000      0x103 ./Core/Src/main.o
+ .debug_macro   0x00000000       0x6a ./Core/Src/main.o
+ .debug_macro   0x00000000      0x1df ./Core/Src/main.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/main.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/main.o
+ .debug_macro   0x00000000       0xbd ./Core/Src/main.o
+ .debug_macro   0x00000000      0xd23 ./Core/Src/main.o
+ .debug_macro   0x00000000     0xe09e ./Core/Src/main.o
+ .debug_macro   0x00000000       0x6d ./Core/Src/main.o
+ .debug_macro   0x00000000       0x61 ./Core/Src/main.o
+ .debug_macro   0x00000000       0x24 ./Core/Src/main.o
+ .debug_macro   0x00000000       0x43 ./Core/Src/main.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/main.o
+ .debug_macro   0x00000000      0x190 ./Core/Src/main.o
+ .debug_macro   0x00000000      0x370 ./Core/Src/main.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/main.o
+ .debug_macro   0x00000000       0x4a ./Core/Src/main.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/main.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/main.o
+ .debug_macro   0x00000000       0x58 ./Core/Src/main.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/main.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/main.o
+ .debug_macro   0x00000000      0x185 ./Core/Src/main.o
+ .debug_macro   0x00000000      0x19b ./Core/Src/main.o
+ .debug_macro   0x00000000       0x94 ./Core/Src/main.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/main.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/motor.o
+ .text          0x00000000        0x0 ./Core/Src/motor.o
+ .data          0x00000000        0x0 ./Core/Src/motor.o
+ .bss           0x00000000        0x0 ./Core/Src/motor.o
+ .debug_macro   0x00000000      0xacc ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x2e ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x51 ./Core/Src/motor.o
+ .debug_macro   0x00000000      0x103 ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x6a ./Core/Src/motor.o
+ .debug_macro   0x00000000      0x1df ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/motor.o
+ .debug_macro   0x00000000       0xbd ./Core/Src/motor.o
+ .debug_macro   0x00000000      0xd23 ./Core/Src/motor.o
+ .debug_macro   0x00000000     0xe09e ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x6d ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x61 ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x24 ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x43 ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/motor.o
+ .debug_macro   0x00000000      0x190 ./Core/Src/motor.o
+ .debug_macro   0x00000000      0x370 ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x4a ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x58 ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/motor.o
+ .debug_macro   0x00000000      0x185 ./Core/Src/motor.o
+ .debug_macro   0x00000000      0x19b ./Core/Src/motor.o
+ .debug_macro   0x00000000       0x94 ./Core/Src/motor.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/mpu6500.o
+ .text          0x00000000        0x0 ./Core/Src/mpu6500.o
+ .data          0x00000000        0x0 ./Core/Src/mpu6500.o
+ .bss           0x00000000        0x0 ./Core/Src/mpu6500.o
+ .bss.gx_raw    0x00000000        0x2 ./Core/Src/mpu6500.o
+ .bss.gy_raw    0x00000000        0x2 ./Core/Src/mpu6500.o
+ .bss.gz_raw    0x00000000        0x2 ./Core/Src/mpu6500.o
+ .text.MPU6500_Read_Gyro
+                0x00000000       0xc8 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000      0xacc ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x2e ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x51 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000      0x103 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x6a ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000      0x1df ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0xbd ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000      0xd23 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000     0xe09e ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x6d ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x61 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x24 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x43 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000      0x190 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000      0x370 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x4a ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x58 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000      0x185 ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000      0x19b ./Core/Src/mpu6500.o
+ .debug_macro   0x00000000       0x94 ./Core/Src/mpu6500.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/oled1306.o
+ .text          0x00000000        0x0 ./Core/Src/oled1306.o
+ .data          0x00000000        0x0 ./Core/Src/oled1306.o
+ .bss           0x00000000        0x0 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000      0xacc ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x51 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000      0x103 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x6a ./Core/Src/oled1306.o
+ .debug_macro   0x00000000      0x1df ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x2e ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0xbd ./Core/Src/oled1306.o
+ .debug_macro   0x00000000      0xd23 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000     0xe09e ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x6d ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x61 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x24 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x43 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000      0x190 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000      0x370 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x4a ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x58 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/oled1306.o
+ .debug_macro   0x00000000      0x185 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000      0x19b ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x94 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/oled1306.o
+ .debug_macro   0x00000000       0x3c ./Core/Src/oled1306.o
+ .group         0x00000000        0xc ./Core/Src/pid.o
+ .group         0x00000000        0xc ./Core/Src/pid.o
+ .group         0x00000000        0xc ./Core/Src/pid.o
+ .group         0x00000000        0xc ./Core/Src/pid.o
+ .group         0x00000000        0xc ./Core/Src/pid.o
+ .group         0x00000000        0xc ./Core/Src/pid.o
+ .group         0x00000000        0xc ./Core/Src/pid.o
+ .text          0x00000000        0x0 ./Core/Src/pid.o
+ .data          0x00000000        0x0 ./Core/Src/pid.o
+ .bss           0x00000000        0x0 ./Core/Src/pid.o
+ .debug_macro   0x00000000      0xacc ./Core/Src/pid.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/pid.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/pid.o
+ .debug_macro   0x00000000       0x51 ./Core/Src/pid.o
+ .debug_macro   0x00000000      0x103 ./Core/Src/pid.o
+ .debug_macro   0x00000000       0x6a ./Core/Src/pid.o
+ .debug_macro   0x00000000      0x1df ./Core/Src/pid.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/stm32f1xx_it.o
+ .text          0x00000000        0x0 ./Core/Src/stm32f1xx_it.o
+ .data          0x00000000        0x0 ./Core/Src/stm32f1xx_it.o
+ .bss           0x00000000        0x0 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000      0xacc ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x2e ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x51 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000      0x103 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x6a ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000      0x1df ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0xbd ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000      0xd23 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000     0xe09e ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x6d ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x61 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x24 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x43 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000      0x190 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000      0x370 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x4a ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x58 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000      0x185 ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000      0x19b ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00000000       0x94 ./Core/Src/stm32f1xx_it.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/syscalls.o
+ .text          0x00000000        0x0 ./Core/Src/syscalls.o
+ .data          0x00000000        0x0 ./Core/Src/syscalls.o
+ .bss           0x00000000        0x0 ./Core/Src/syscalls.o
+ .bss.__env     0x00000000        0x4 ./Core/Src/syscalls.o
+ .data.environ  0x00000000        0x4 ./Core/Src/syscalls.o
+ .text.initialise_monitor_handles
+                0x00000000        0xc ./Core/Src/syscalls.o
+ .text._getpid  0x00000000        0xe ./Core/Src/syscalls.o
+ .text._kill    0x00000000       0x20 ./Core/Src/syscalls.o
+ .text._exit    0x00000000       0x16 ./Core/Src/syscalls.o
+ .text._read    0x00000000       0x3a ./Core/Src/syscalls.o
+ .text._write   0x00000000       0x38 ./Core/Src/syscalls.o
+ .text._close   0x00000000       0x16 ./Core/Src/syscalls.o
+ .text._fstat   0x00000000       0x1e ./Core/Src/syscalls.o
+ .text._isatty  0x00000000       0x14 ./Core/Src/syscalls.o
+ .text._lseek   0x00000000       0x18 ./Core/Src/syscalls.o
+ .text._open    0x00000000       0x1a ./Core/Src/syscalls.o
+ .text._wait    0x00000000       0x1e ./Core/Src/syscalls.o
+ .text._unlink  0x00000000       0x1e ./Core/Src/syscalls.o
+ .text._times   0x00000000       0x16 ./Core/Src/syscalls.o
+ .text._stat    0x00000000       0x1e ./Core/Src/syscalls.o
+ .text._link    0x00000000       0x20 ./Core/Src/syscalls.o
+ .text._fork    0x00000000       0x16 ./Core/Src/syscalls.o
+ .text._execve  0x00000000       0x22 ./Core/Src/syscalls.o
+ .debug_info    0x00000000      0x6a3 ./Core/Src/syscalls.o
+ .debug_abbrev  0x00000000      0x1b6 ./Core/Src/syscalls.o
+ .debug_aranges
+                0x00000000       0xa8 ./Core/Src/syscalls.o
+ .debug_rnglists
+                0x00000000       0x79 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000      0x274 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000      0xacc ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x5b ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x24 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x94 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x43 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x57 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000      0x190 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000      0x370 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x4a ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x58 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/syscalls.o
+ .debug_macro   0x00000000      0x185 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x3c ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x6a ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x52 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x52 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0xcf ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x3d ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x35 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000      0x12c ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x29 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000      0x242 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000      0x146 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000      0x103 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000      0x1df ./Core/Src/syscalls.o
+ .debug_macro   0x00000000      0x18a ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/syscalls.o
+ .debug_macro   0x00000000       0xce ./Core/Src/syscalls.o
+ .debug_line    0x00000000      0x8ac ./Core/Src/syscalls.o
+ .debug_str     0x00000000     0x9984 ./Core/Src/syscalls.o
+ .comment       0x00000000       0x44 ./Core/Src/syscalls.o
+ .debug_frame   0x00000000      0x2ac ./Core/Src/syscalls.o
+ .ARM.attributes
+                0x00000000       0x2d ./Core/Src/syscalls.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/sysmem.o
+ .text          0x00000000        0x0 ./Core/Src/sysmem.o
+ .data          0x00000000        0x0 ./Core/Src/sysmem.o
+ .bss           0x00000000        0x0 ./Core/Src/sysmem.o
+ .bss.__sbrk_heap_end
+                0x00000000        0x4 ./Core/Src/sysmem.o
+ .text._sbrk    0x00000000       0x6c ./Core/Src/sysmem.o
+ .debug_info    0x00000000      0x168 ./Core/Src/sysmem.o
+ .debug_abbrev  0x00000000       0xbc ./Core/Src/sysmem.o
+ .debug_aranges
+                0x00000000       0x20 ./Core/Src/sysmem.o
+ .debug_rnglists
+                0x00000000       0x13 ./Core/Src/sysmem.o
+ .debug_macro   0x00000000      0x112 ./Core/Src/sysmem.o
+ .debug_macro   0x00000000      0xacc ./Core/Src/sysmem.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/sysmem.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/sysmem.o
+ .debug_macro   0x00000000       0x5b ./Core/Src/sysmem.o
+ .debug_macro   0x00000000       0x24 ./Core/Src/sysmem.o
+ .debug_macro   0x00000000       0x94 ./Core/Src/sysmem.o
+ .debug_macro   0x00000000       0x43 ./Core/Src/sysmem.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/sysmem.o
+ .debug_macro   0x00000000      0x190 ./Core/Src/sysmem.o
+ .debug_macro   0x00000000       0x57 ./Core/Src/sysmem.o
+ .debug_macro   0x00000000      0x370 ./Core/Src/sysmem.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/sysmem.o
+ .debug_macro   0x00000000       0x4a ./Core/Src/sysmem.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/sysmem.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/sysmem.o
+ .debug_macro   0x00000000       0x58 ./Core/Src/sysmem.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/sysmem.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/sysmem.o
+ .debug_macro   0x00000000      0x185 ./Core/Src/sysmem.o
+ .debug_macro   0x00000000      0x23c ./Core/Src/sysmem.o
+ .debug_macro   0x00000000      0x103 ./Core/Src/sysmem.o
+ .debug_macro   0x00000000       0x6a ./Core/Src/sysmem.o
+ .debug_macro   0x00000000      0x1df ./Core/Src/sysmem.o
+ .debug_line    0x00000000      0x588 ./Core/Src/sysmem.o
+ .debug_str     0x00000000     0x7722 ./Core/Src/sysmem.o
+ .comment       0x00000000       0x44 ./Core/Src/sysmem.o
+ .debug_frame   0x00000000       0x34 ./Core/Src/sysmem.o
+ .ARM.attributes
+                0x00000000       0x2d ./Core/Src/sysmem.o
+ .group         0x00000000        0xc ./Core/Src/system_stm32f1xx.o
+ .group         0x00000000        0xc ./Core/Src/system_stm32f1xx.o
+ .group         0x00000000        0xc ./Core/Src/system_stm32f1xx.o
+ .group         0x00000000        0xc ./Core/Src/system_stm32f1xx.o
+ .group         0x00000000        0xc ./Core/Src/system_stm32f1xx.o
+ .group         0x00000000        0xc ./Core/Src/system_stm32f1xx.o
+ .group         0x00000000        0xc ./Core/Src/system_stm32f1xx.o
+ .group         0x00000000        0xc ./Core/Src/system_stm32f1xx.o
+ .group         0x00000000        0xc ./Core/Src/system_stm32f1xx.o
+ .group         0x00000000        0xc ./Core/Src/system_stm32f1xx.o
+ .group         0x00000000        0xc ./Core/Src/system_stm32f1xx.o
+ .group         0x00000000        0xc ./Core/Src/system_stm32f1xx.o
+ .group         0x00000000        0xc ./Core/Src/system_stm32f1xx.o
+ .group         0x00000000        0xc ./Core/Src/system_stm32f1xx.o
+ .group         0x00000000        0xc ./Core/Src/system_stm32f1xx.o
+ .text          0x00000000        0x0 ./Core/Src/system_stm32f1xx.o
+ .data          0x00000000        0x0 ./Core/Src/system_stm32f1xx.o
+ .bss           0x00000000        0x0 ./Core/Src/system_stm32f1xx.o
+ .data.SystemCoreClock
+                0x00000000        0x4 ./Core/Src/system_stm32f1xx.o
+ .rodata.AHBPrescTable
+                0x00000000       0x10 ./Core/Src/system_stm32f1xx.o
+ .rodata.APBPrescTable
+                0x00000000        0x8 ./Core/Src/system_stm32f1xx.o
+ .text.SystemCoreClockUpdate
+                0x00000000       0xe4 ./Core/Src/system_stm32f1xx.o
+ .debug_macro   0x00000000      0xacc ./Core/Src/system_stm32f1xx.o
+ .debug_macro   0x00000000       0x2e ./Core/Src/system_stm32f1xx.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/system_stm32f1xx.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/system_stm32f1xx.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/system_stm32f1xx.o
+ .debug_macro   0x00000000       0x51 ./Core/Src/system_stm32f1xx.o
+ .debug_macro   0x00000000      0x103 ./Core/Src/system_stm32f1xx.o
+ .debug_macro   0x00000000       0x6a ./Core/Src/system_stm32f1xx.o
+ .debug_macro   0x00000000      0x1df ./Core/Src/system_stm32f1xx.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/system_stm32f1xx.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/system_stm32f1xx.o
+ .debug_macro   0x00000000       0xbd ./Core/Src/system_stm32f1xx.o
+ .debug_macro   0x00000000      0xd23 ./Core/Src/system_stm32f1xx.o
+ .debug_macro   0x00000000     0xe09e ./Core/Src/system_stm32f1xx.o
+ .debug_macro   0x00000000       0x6d ./Core/Src/system_stm32f1xx.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/uart.o
+ .text          0x00000000        0x0 ./Core/Src/uart.o
+ .data          0x00000000        0x0 ./Core/Src/uart.o
+ .bss           0x00000000        0x0 ./Core/Src/uart.o
+ .debug_macro   0x00000000      0xacc ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x2e ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x51 ./Core/Src/uart.o
+ .debug_macro   0x00000000      0x103 ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x6a ./Core/Src/uart.o
+ .debug_macro   0x00000000      0x1df ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/uart.o
+ .debug_macro   0x00000000       0xbd ./Core/Src/uart.o
+ .debug_macro   0x00000000      0xd23 ./Core/Src/uart.o
+ .debug_macro   0x00000000     0xe09e ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x6d ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x61 ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x24 ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x43 ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/uart.o
+ .debug_macro   0x00000000      0x190 ./Core/Src/uart.o
+ .debug_macro   0x00000000      0x370 ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x4a ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x58 ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/uart.o
+ .debug_macro   0x00000000      0x185 ./Core/Src/uart.o
+ .debug_macro   0x00000000      0x19b ./Core/Src/uart.o
+ .debug_macro   0x00000000       0x94 ./Core/Src/uart.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .group         0x00000000        0xc ./Core/Src/ultrasonic.o
+ .text          0x00000000        0x0 ./Core/Src/ultrasonic.o
+ .data          0x00000000        0x0 ./Core/Src/ultrasonic.o
+ .bss           0x00000000        0x0 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000      0xacc ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x2e ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x51 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000      0x103 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x6a ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000      0x1df ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x22 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0xbd ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000      0xd23 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000     0xe09e ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x6d ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x61 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x24 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x43 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000      0x190 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000      0x370 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x16 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x4a ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x34 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x10 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x58 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x8e ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x1c ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000      0x185 ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000      0x19b ./Core/Src/ultrasonic.o
+ .debug_macro   0x00000000       0x94 ./Core/Src/ultrasonic.o
+ .text          0x00000000       0x14 ./Core/Startup/startup_stm32f103c8tx.o
+ .data          0x00000000        0x0 ./Core/Startup/startup_stm32f103c8tx.o
+ .bss           0x00000000        0x0 ./Core/Startup/startup_stm32f103c8tx.o
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+ .text.exit     0x00000000       0x24 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+ .debug_frame   0x00000000       0x28 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.std      0x00000000       0x6c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.stdio_exit_handler
+                0x00000000       0x18 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.cleanup_stdio
+                0x00000000       0x40 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_lock
+                0x00000000       0x18 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock
+                0x00000000       0x18 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.global_stdio_init.part.0
+                0x00000000       0x3c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__sfp_lock_acquire
+                0x00000000        0xc E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__sfp_lock_release
+                0x00000000        0xc E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__sfp    0x00000000       0xa4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__sinit  0x00000000       0x30 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_lock_all
+                0x00000000       0x1c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock_all
+                0x00000000       0x1c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .data.__sglue  0x00000000        0xc E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .bss.__sf      0x00000000      0x138 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .bss.__stdio_exit_handler
+                0x00000000        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .debug_frame   0x00000000      0x144 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+ .text._fwalk_sglue
+                0x00000000       0x3c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+ .debug_frame   0x00000000       0x34 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .text.__sread  0x00000000       0x22 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .text.__seofread
+                0x00000000        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .text.__swrite
+                0x00000000       0x38 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .text.__sseek  0x00000000       0x24 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .text.__sclose
+                0x00000000        0x8 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .debug_frame   0x00000000       0x88 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+ .text._close_r
+                0x00000000       0x20 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+ .debug_frame   0x00000000       0x2c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .text._reclaim_reent
+                0x00000000       0xbc E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .bss.errno     0x00000000        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .debug_frame   0x00000000       0x38 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+ .data._impure_ptr
+                0x00000000        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+ .data._impure_data
+                0x00000000       0x4c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+ .text._lseek_r
+                0x00000000       0x24 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+ .debug_frame   0x00000000       0x2c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+ .text._read_r  0x00000000       0x24 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+ .debug_frame   0x00000000       0x2c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+ .text._write_r
+                0x00000000       0x24 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+ .debug_frame   0x00000000       0x2c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-errno.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-errno.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-errno.o)
+ .text.__errno  0x00000000        0xc E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-errno.o)
+ .debug_frame   0x00000000       0x20 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-errno.o)
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-errno.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_init
+                0x00000000        0x2 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_init_recursive
+                0x00000000        0x2 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close
+                0x00000000        0x2 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close_recursive
+                0x00000000        0x2 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire
+                0x00000000        0x2 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire_recursive
+                0x00000000        0x2 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire
+                0x00000000        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire_recursive
+                0x00000000        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_release
+                0x00000000        0x2 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_release_recursive
+                0x00000000        0x2 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___arc4random_mutex
+                0x00000000        0x1 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___dd_hash_mutex
+                0x00000000        0x1 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___tz_mutex
+                0x00000000        0x1 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___env_recursive_mutex
+                0x00000000        0x1 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___malloc_recursive_mutex
+                0x00000000        0x1 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___at_quick_exit_mutex
+                0x00000000        0x1 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___atexit_recursive_mutex
+                0x00000000        0x1 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___sfp_recursive_mutex
+                0x00000000        0x1 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .debug_frame   0x00000000       0xb0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+ .text._free_r  0x00000000       0x90 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+ .debug_frame   0x00000000       0x38 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .text.sbrk_aligned
+                0x00000000       0x44 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .text._malloc_r
+                0x00000000      0x100 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .bss.__malloc_sbrk_start
+                0x00000000        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .bss.__malloc_free_list
+                0x00000000        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .debug_frame   0x00000000       0x50 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .text.__malloc_lock
+                0x00000000        0xc E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .text.__malloc_unlock
+                0x00000000        0xc E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .debug_frame   0x00000000       0x30 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .text.__sflush_r
+                0x00000000      0x100 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .text._fflush_r
+                0x00000000       0x50 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .text.fflush   0x00000000       0x28 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .debug_frame   0x00000000       0x5c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+ .text._sbrk_r  0x00000000       0x20 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+ .debug_frame   0x00000000       0x2c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+ .text          0x00000000      0x168 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_mulsf3.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_mulsf3.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_mulsf3.o)
+ .debug_frame   0x00000000       0x24 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_mulsf3.o)
+ .ARM.attributes
+                0x00000000       0x1d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_mulsf3.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixsfsi.o)
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixsfsi.o)
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtend.o
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtend.o
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtend.o
+ .rodata        0x00000000       0x24 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtend.o
+ .eh_frame      0x00000000        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtend.o
+ .ARM.attributes
+                0x00000000       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtend.o
+ .text          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtn.o
+ .data          0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtn.o
+ .bss           0x00000000        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM              0x20000000         0x00005000         xrw
+FLASH            0x08000000         0x00010000         xr
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crti.o
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+LOAD ./Core/Src/delay.o
+LOAD ./Core/Src/encoder.o
+LOAD ./Core/Src/hc05.o
+LOAD ./Core/Src/i2c.o
+LOAD ./Core/Src/io_device.o
+LOAD ./Core/Src/main.o
+LOAD ./Core/Src/motor.o
+LOAD ./Core/Src/mpu6500.o
+LOAD ./Core/Src/oled1306.o
+LOAD ./Core/Src/pid.o
+LOAD ./Core/Src/stm32f1xx_it.o
+LOAD ./Core/Src/syscalls.o
+LOAD ./Core/Src/sysmem.o
+LOAD ./Core/Src/system_stm32f1xx.o
+LOAD ./Core/Src/uart.o
+LOAD ./Core/Src/ultrasonic.o
+LOAD ./Core/Startup/startup_stm32f103c8tx.o
+START GROUP
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a
+END GROUP
+START GROUP
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a
+END GROUP
+START GROUP
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a
+END GROUP
+START GROUP
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a
+END GROUP
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtend.o
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtn.o
+                0x20005000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+                0x00000200                        _Min_Heap_Size = 0x200
+                0x00000400                        _Min_Stack_Size = 0x400
+
+.isr_vector     0x08000000      0x10c
+                0x08000000                        . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000      0x10c ./Core/Startup/startup_stm32f103c8tx.o
+                0x08000000                g_pfnVectors
+                0x0800010c                        . = ALIGN (0x4)
+
+.text           0x0800010c     0x2918
+                0x0800010c                        . = ALIGN (0x4)
+ *(.text)
+ .text          0x0800010c       0x40 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+ .text          0x0800014c      0x21c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
+                0x0800014c                __aeabi_frsub
+                0x08000154                __subsf3
+                0x08000154                __aeabi_fsub
+                0x08000158                __aeabi_fadd
+                0x08000158                __addsf3
+                0x080002b8                __aeabi_ui2f
+                0x080002b8                __floatunsisf
+                0x080002c0                __aeabi_i2f
+                0x080002c0                __floatsisf
+                0x080002dc                __aeabi_ul2f
+                0x080002dc                __floatundisf
+                0x080002ec                __aeabi_l2f
+                0x080002ec                __floatdisf
+ .text          0x08000368      0x2a0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
+                0x08000368                __mulsf3
+                0x08000368                __aeabi_fmul
+                0x080004d0                __aeabi_fdiv
+                0x080004d0                __divsf3
+ .text          0x08000608       0xec E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
+                0x08000608                __gesf2
+                0x08000608                __gtsf2
+                0x08000610                __lesf2
+                0x08000610                __ltsf2
+                0x08000618                __nesf2
+                0x08000618                __eqsf2
+                0x08000618                __cmpsf2
+                0x08000678                __aeabi_cfrcmple
+                0x08000680                __aeabi_cfcmpeq
+                0x08000680                __aeabi_cfcmple
+                0x08000690                __aeabi_fcmpeq
+                0x080006a4                __aeabi_fcmplt
+                0x080006b8                __aeabi_fcmple
+                0x080006cc                __aeabi_fcmpge
+                0x080006e0                __aeabi_fcmpgt
+ .text          0x080006f4       0x4c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixsfsi.o)
+                0x080006f4                __aeabi_f2iz
+                0x080006f4                __fixsfsi
+ *(.text*)
+ .text.__NVIC_SetPriority
+                0x08000740       0x54 ./Core/Src/delay.o
+ .text.SysTick_Config
+                0x08000794       0x44 ./Core/Src/delay.o
+ .text.SysTick_Handler
+                0x080007d8       0x1c ./Core/Src/delay.o
+                0x080007d8                SysTick_Handler
+ .text.delay_init
+                0x080007f4       0x40 ./Core/Src/delay.o
+                0x080007f4                delay_init
+ .text.delay_us
+                0x08000834       0x34 ./Core/Src/delay.o
+                0x08000834                delay_us
+ .text.delay_ms
+                0x08000868       0x30 ./Core/Src/delay.o
+                0x08000868                delay_ms
+ .text.millis   0x08000898       0x14 ./Core/Src/delay.o
+                0x08000898                millis
+ .text.micros   0x080008ac       0x14 ./Core/Src/delay.o
+                0x080008ac                micros
+ .text.encoder_init
+                0x080008c0       0xe0 ./Core/Src/encoder.o
+                0x080008c0                encoder_init
+ .text.hc05_process_cmd
+                0x080009a0      0x1b0 ./Core/Src/hc05.o
+                0x080009a0                hc05_process_cmd
+ .text.hc05_send_telemetry
+                0x08000b50       0x94 ./Core/Src/hc05.o
+                0x08000b50                hc05_send_telemetry
+ .text.I2C2_Init
+                0x08000be4       0xc4 ./Core/Src/i2c.o
+                0x08000be4                I2C2_Init
+ .text.I2C2_Mem_Write
+                0x08000ca8      0x158 ./Core/Src/i2c.o
+                0x08000ca8                I2C2_Mem_Write
+ .text.I2C2_Mem_Read
+                0x08000e00      0x234 ./Core/Src/i2c.o
+                0x08000e00                I2C2_Mem_Read
+ .text.io_init  0x08001034       0x8c ./Core/Src/io_device.o
+                0x08001034                io_init
+ .text.led_set  0x080010c0       0x54 ./Core/Src/io_device.o
+                0x080010c0                led_set
+ .text.buzzer_set
+                0x08001114       0x2c ./Core/Src/io_device.o
+                0x08001114                buzzer_set
+ .text.Clock_Init_64MHz
+                0x08001140       0xa4 ./Core/Src/main.o
+                0x08001140                Clock_Init_64MHz
+ .text.I2C_FastMode_Config
+                0x080011e4       0x88 ./Core/Src/main.o
+                0x080011e4                I2C_FastMode_Config
+ .text.update_oled_display
+                0x0800126c      0x164 ./Core/Src/main.o
+ .text.main     0x080013d0      0x744 ./Core/Src/main.o
+                0x080013d0                main
+ .text.motor_init
+                0x08001b14       0xac ./Core/Src/motor.o
+                0x08001b14                motor_init
+ .text.motor_drive
+                0x08001bc0       0xa4 ./Core/Src/motor.o
+                0x08001bc0                motor_drive
+ .text.motor_stop
+                0x08001c64       0x30 ./Core/Src/motor.o
+                0x08001c64                motor_stop
+ .text.motor_emergency_abs
+                0x08001c94       0x38 ./Core/Src/motor.o
+                0x08001c94                motor_emergency_abs
+ .text.MPU6500_Init
+                0x08001ccc       0x80 ./Core/Src/mpu6500.o
+                0x08001ccc                MPU6500_Init
+ .text.MPU6500_Calibrate
+                0x08001d4c       0x90 ./Core/Src/mpu6500.o
+                0x08001d4c                MPU6500_Calibrate
+ .text.MPU6500_UpdateYaw
+                0x08001ddc       0xec ./Core/Src/mpu6500.o
+                0x08001ddc                MPU6500_UpdateYaw
+ .text.oled_cmd
+                0x08001ec8       0x1e ./Core/Src/oled1306.o
+ *fill*         0x08001ee6        0x2 
+ .text.oled_init
+                0x08001ee8       0x6c ./Core/Src/oled1306.o
+                0x08001ee8                oled_init
+ .text.oled_flush
+                0x08001f54       0x4c ./Core/Src/oled1306.o
+                0x08001f54                oled_flush
+ .text.oled_clear
+                0x08001fa0       0x18 ./Core/Src/oled1306.o
+                0x08001fa0                oled_clear
+ .text.oled_char
+                0x08001fb8       0x9c ./Core/Src/oled1306.o
+ .text.oled_str
+                0x08002054       0x40 ./Core/Src/oled1306.o
+                0x08002054                oled_str
+ .text.oled_num
+                0x08002094       0xe4 ./Core/Src/oled1306.o
+                0x08002094                oled_num
+ .text.PID_Init
+                0x08002178       0x52 ./Core/Src/pid.o
+                0x08002178                PID_Init
+ .text.PID_Reset
+                0x080021ca       0x22 ./Core/Src/pid.o
+                0x080021ca                PID_Reset
+ .text.PID_Compute
+                0x080021ec      0x12c ./Core/Src/pid.o
+                0x080021ec                PID_Compute
+ .text.NMI_Handler
+                0x08002318        0x8 ./Core/Src/stm32f1xx_it.o
+                0x08002318                NMI_Handler
+ .text.HardFault_Handler
+                0x08002320        0x8 ./Core/Src/stm32f1xx_it.o
+                0x08002320                HardFault_Handler
+ .text.MemManage_Handler
+                0x08002328        0x8 ./Core/Src/stm32f1xx_it.o
+                0x08002328                MemManage_Handler
+ .text.BusFault_Handler
+                0x08002330        0x8 ./Core/Src/stm32f1xx_it.o
+                0x08002330                BusFault_Handler
+ .text.UsageFault_Handler
+                0x08002338        0x8 ./Core/Src/stm32f1xx_it.o
+                0x08002338                UsageFault_Handler
+ .text.SVC_Handler
+                0x08002340        0xc ./Core/Src/stm32f1xx_it.o
+                0x08002340                SVC_Handler
+ .text.DebugMon_Handler
+                0x0800234c        0xc ./Core/Src/stm32f1xx_it.o
+                0x0800234c                DebugMon_Handler
+ .text.PendSV_Handler
+                0x08002358        0xc ./Core/Src/stm32f1xx_it.o
+                0x08002358                PendSV_Handler
+ .text.SystemInit
+                0x08002364        0xc ./Core/Src/system_stm32f1xx.o
+                0x08002364                SystemInit
+ .text.__NVIC_EnableIRQ
+                0x08002370       0x38 ./Core/Src/uart.o
+ .text.uart_init
+                0x080023a8       0x78 ./Core/Src/uart.o
+                0x080023a8                uart_init
+ .text.uart_send_char
+                0x08002420       0x2c ./Core/Src/uart.o
+                0x08002420                uart_send_char
+ .text.uart_send_str
+                0x0800244c       0x2a ./Core/Src/uart.o
+                0x0800244c                uart_send_str
+ *fill*         0x08002476        0x2 
+ .text.uart_send_num
+                0x08002478       0xac ./Core/Src/uart.o
+                0x08002478                uart_send_num
+ .text.USART2_IRQHandler
+                0x08002524       0x34 ./Core/Src/uart.o
+                0x08002524                USART2_IRQHandler
+ .text.__NVIC_EnableIRQ
+                0x08002558       0x38 ./Core/Src/ultrasonic.o
+ .text.ultrasonic_init
+                0x08002590       0xc0 ./Core/Src/ultrasonic.o
+                0x08002590                ultrasonic_init
+ .text.trig_sensor
+                0x08002650       0x64 ./Core/Src/ultrasonic.o
+ .text.ultrasonic_update_non_blocking
+                0x080026b4       0x64 ./Core/Src/ultrasonic.o
+                0x080026b4                ultrasonic_update_non_blocking
+ .text.EXTI9_5_IRQHandler
+                0x08002718      0x1a4 ./Core/Src/ultrasonic.o
+                0x08002718                EXTI9_5_IRQHandler
+ .text.EXTI15_10_IRQHandler
+                0x080028bc       0xac ./Core/Src/ultrasonic.o
+                0x080028bc                EXTI15_10_IRQHandler
+ .text.Reset_Handler
+                0x08002968       0x48 ./Core/Startup/startup_stm32f103c8tx.o
+                0x08002968                Reset_Handler
+ .text.Default_Handler
+                0x080029b0        0x2 ./Core/Startup/startup_stm32f103c8tx.o
+                0x080029b0                RTC_Alarm_IRQHandler
+                0x080029b0                EXTI2_IRQHandler
+                0x080029b0                TIM1_CC_IRQHandler
+                0x080029b0                PVD_IRQHandler
+                0x080029b0                EXTI3_IRQHandler
+                0x080029b0                EXTI0_IRQHandler
+                0x080029b0                I2C2_EV_IRQHandler
+                0x080029b0                ADC1_2_IRQHandler
+                0x080029b0                SPI1_IRQHandler
+                0x080029b0                TAMPER_IRQHandler
+                0x080029b0                DMA1_Channel4_IRQHandler
+                0x080029b0                USART3_IRQHandler
+                0x080029b0                RTC_IRQHandler
+                0x080029b0                DMA1_Channel7_IRQHandler
+                0x080029b0                CAN1_RX1_IRQHandler
+                0x080029b0                TIM4_IRQHandler
+                0x080029b0                I2C1_EV_IRQHandler
+                0x080029b0                DMA1_Channel6_IRQHandler
+                0x080029b0                TIM3_IRQHandler
+                0x080029b0                RCC_IRQHandler
+                0x080029b0                TIM1_TRG_COM_IRQHandler
+                0x080029b0                DMA1_Channel1_IRQHandler
+                0x080029b0                Default_Handler
+                0x080029b0                SPI2_IRQHandler
+                0x080029b0                DMA1_Channel5_IRQHandler
+                0x080029b0                EXTI4_IRQHandler
+                0x080029b0                USB_LP_CAN1_RX0_IRQHandler
+                0x080029b0                USB_HP_CAN1_TX_IRQHandler
+                0x080029b0                DMA1_Channel3_IRQHandler
+                0x080029b0                TIM1_UP_IRQHandler
+                0x080029b0                WWDG_IRQHandler
+                0x080029b0                TIM2_IRQHandler
+                0x080029b0                TIM1_BRK_IRQHandler
+                0x080029b0                EXTI1_IRQHandler
+                0x080029b0                I2C2_ER_IRQHandler
+                0x080029b0                DMA1_Channel2_IRQHandler
+                0x080029b0                CAN1_SCE_IRQHandler
+                0x080029b0                FLASH_IRQHandler
+                0x080029b0                USART1_IRQHandler
+                0x080029b0                I2C1_ER_IRQHandler
+                0x080029b0                USBWakeUp_IRQHandler
+ .text.memset   0x080029b2       0x10 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+                0x080029b2                memset
+ *fill*         0x080029c2        0x2 
+ .text.__libc_init_array
+                0x080029c4       0x48 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+                0x080029c4                __libc_init_array
+ *(.glue_7)
+ .glue_7        0x08002a0c        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x08002a0c        0x0 linker stubs
+ *(.eh_frame)
+ .eh_frame      0x08002a0c        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+ *(.init)
+ .init          0x08002a0c        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crti.o
+                0x08002a0c                _init
+ .init          0x08002a10        0x8 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtn.o
+ *(.fini)
+ .fini          0x08002a18        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crti.o
+                0x08002a18                _fini
+ .fini          0x08002a1c        0x8 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtn.o
+                0x08002a24                        . = ALIGN (0x4)
+                0x08002a24                        _etext = .
+
+.vfp11_veneer   0x08002a24        0x0
+ .vfp11_veneer  0x08002a24        0x0 linker stubs
+
+.v4_bx          0x08002a24        0x0
+ .v4_bx         0x08002a24        0x0 linker stubs
+
+.iplt           0x08002a24        0x0
+ .iplt          0x08002a24        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+
+.rodata         0x08002a24      0x1d0
+                0x08002a24                        . = ALIGN (0x4)
+ *(.rodata)
+ .rodata        0x08002a24       0x6d ./Core/Src/hc05.o
+ *fill*         0x08002a91        0x3 
+ .rodata        0x08002a94       0x84 ./Core/Src/main.o
+ .rodata        0x08002b18       0x19 ./Core/Src/oled1306.o
+ *(.rodata*)
+ *fill*         0x08002b31        0x3 
+ .rodata.F5     0x08002b34       0xbe ./Core/Src/oled1306.o
+                0x08002bf4                        . = ALIGN (0x4)
+ *fill*         0x08002bf2        0x2 
+
+.ARM.extab      0x08002bf4        0x0
+                0x08002bf4                        . = ALIGN (0x4)
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+                0x08002bf4                        . = ALIGN (0x4)
+
+.ARM            0x08002bf4        0x0
+                0x08002bf4                        . = ALIGN (0x4)
+                0x08002bf4                        __exidx_start = .
+ *(.ARM.exidx*)
+                0x08002bf4                        __exidx_end = .
+                0x08002bf4                        . = ALIGN (0x4)
+
+.preinit_array  0x08002bf4        0x0
+                0x08002bf4                        . = ALIGN (0x4)
+                0x08002bf4                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array*)
+                0x08002bf4                        PROVIDE (__preinit_array_end = .)
+                0x08002bf4                        . = ALIGN (0x4)
+
+.init_array     0x08002bf4        0x4
+                0x08002bf4                        . = ALIGN (0x4)
+                0x08002bf4                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array*)
+ .init_array    0x08002bf4        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+                0x08002bf8                        PROVIDE (__init_array_end = .)
+                0x08002bf8                        . = ALIGN (0x4)
+
+.fini_array     0x08002bf8        0x4
+                0x08002bf8                        . = ALIGN (0x4)
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array*)
+ .fini_array    0x08002bf8        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+                [!provide]                        PROVIDE (__fini_array_end = .)
+                0x08002bfc                        . = ALIGN (0x4)
+                0x08002bfc                        _sidata = LOADADDR (.data)
+
+.rel.dyn        0x08002bfc        0x0
+ .rel.iplt      0x08002bfc        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+
+.data           0x20000000       0x14 load address 0x08002bfc
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data)
+ *(.data*)
+ .data.current_state
+                0x20000000        0x4 ./Core/Src/hc05.o
+ .data.abs_mute
+                0x20000004        0x1 ./Core/Src/main.o
+                0x20000004                abs_mute
+ .data.robot_state
+                0x20000005        0x1 ./Core/Src/main.o
+                0x20000005                robot_state
+ *fill*         0x20000006        0x2 
+ .data.df       0x20000008        0x4 ./Core/Src/ultrasonic.o
+                0x20000008                df
+ .data.dr       0x2000000c        0x4 ./Core/Src/ultrasonic.o
+                0x2000000c                dr
+ .data.dl       0x20000010        0x4 ./Core/Src/ultrasonic.o
+                0x20000010                dl
+ *(.RamFunc)
+ *(.RamFunc*)
+                0x20000014                        . = ALIGN (0x4)
+                0x20000014                        _edata = .
+
+.igot.plt       0x20000014        0x0 load address 0x08002c10
+ .igot.plt      0x20000014        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+                0x20000014                        . = ALIGN (0x4)
+
+.bss            0x20000014      0x2a4 load address 0x08002c10
+                0x20000014                        _sbss = .
+                0x20000014                        __bss_start__ = _sbss
+ *(.bss)
+ .bss           0x20000014       0x1c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+ *(.bss*)
+ .bss.ms_ticks  0x20000030        0x4 ./Core/Src/delay.o
+                0x20000030                ms_ticks
+ .bss.enc_L     0x20000034        0x4 ./Core/Src/encoder.o
+                0x20000034                enc_L
+ .bss.enc_R     0x20000038        0x4 ./Core/Src/encoder.o
+                0x20000038                enc_R
+ .bss.last_send_time.0
+                0x2000003c        0x4 ./Core/Src/hc05.o
+ .bss.t_brake   0x20000040        0x4 ./Core/Src/main.o
+                0x20000040                t_brake
+ .bss.turn_cooldown_timer
+                0x20000044        0x4 ./Core/Src/main.o
+ .bss.safe_cooldown_timer
+                0x20000048        0x4 ./Core/Src/main.o
+ .bss.back_escape_timer
+                0x2000004c        0x4 ./Core/Src/main.o
+ .bss.alley_clear_flag
+                0x20000050        0x1 ./Core/Src/main.o
+ *fill*         0x20000051        0x3 
+ .bss.sensor_sync_timer
+                0x20000054        0x4 ./Core/Src/main.o
+ .bss.is_waiting_sync
+                0x20000058        0x1 ./Core/Src/main.o
+ *fill*         0x20000059        0x3 
+ .bss.blind_window_timer
+                0x2000005c        0x4 ./Core/Src/main.o
+ .bss.yaw_pid   0x20000060       0x20 ./Core/Src/main.o
+                0x20000060                yaw_pid
+ .bss.state     0x20000080        0x1 ./Core/Src/main.o
+                0x20000080                state
+ .bss.turn_dir  0x20000081        0x1 ./Core/Src/main.o
+ *fill*         0x20000082        0x2 
+ .bss.last_oled_time.0
+                0x20000084        0x4 ./Core/Src/main.o
+ .bss.yawAngle  0x20000088        0x4 ./Core/Src/mpu6500.o
+                0x20000088                yawAngle
+ .bss.g_gz_offset
+                0x2000008c        0x4 ./Core/Src/mpu6500.o
+ .bss.mpu_ok    0x20000090        0x1 ./Core/Src/mpu6500.o
+ *fill*         0x20000091        0x3 
+ .bss.last_time.0
+                0x20000094        0x4 ./Core/Src/mpu6500.o
+ .bss.oled_ok   0x20000098        0x1 ./Core/Src/oled1306.o
+ *fill*         0x20000099        0x3 
+ .bss.g_fb      0x2000009c      0x200 ./Core/Src/oled1306.o
+ .bss.uart_rx_buffer
+                0x2000029c        0x1 ./Core/Src/uart.o
+                0x2000029c                uart_rx_buffer
+ .bss.uart_rx_flag
+                0x2000029d        0x1 ./Core/Src/uart.o
+                0x2000029d                uart_rx_flag
+ .bss.is_blind  0x2000029e        0x1 ./Core/Src/ultrasonic.o
+                0x2000029e                is_blind
+ *fill*         0x2000029f        0x1 
+ .bss.t0_f      0x200002a0        0x4 ./Core/Src/ultrasonic.o
+ .bss.t0_r      0x200002a4        0x4 ./Core/Src/ultrasonic.o
+ .bss.t0_l      0x200002a8        0x4 ./Core/Src/ultrasonic.o
+ .bss.emergency_brake_flag
+                0x200002ac        0x1 ./Core/Src/ultrasonic.o
+                0x200002ac                emergency_brake_flag
+ .bss.front_danger_counter
+                0x200002ad        0x1 ./Core/Src/ultrasonic.o
+ *fill*         0x200002ae        0x2 
+ .bss.last_trig_time.1
+                0x200002b0        0x4 ./Core/Src/ultrasonic.o
+ .bss.sensor_idx.0
+                0x200002b4        0x1 ./Core/Src/ultrasonic.o
+ *(COMMON)
+                0x200002b8                        . = ALIGN (0x4)
+ *fill*         0x200002b5        0x3 
+                0x200002b8                        _ebss = .
+                0x200002b8                        __bss_end__ = _ebss
+
+._user_heap_stack
+                0x200002b8      0x600 load address 0x08002c10
+                0x200002b8                        . = ALIGN (0x8)
+                [!provide]                        PROVIDE (end = .)
+                0x200002b8                        PROVIDE (_end = .)
+                0x200004b8                        . = (. + _Min_Heap_Size)
+ *fill*         0x200002b8      0x200 
+                0x200008b8                        . = (. + _Min_Stack_Size)
+ *fill*         0x200004b8      0x400 
+                0x200008b8                        . = ALIGN (0x8)
+
+/DISCARD/
+ libc.a(*)
+ libm.a(*)
+ libgcc.a(*)
+
+.ARM.attributes
+                0x00000000       0x29
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x1d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crti.o
+ .ARM.attributes
+                0x0000001d       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+ .ARM.attributes
+                0x0000004a       0x2d ./Core/Src/delay.o
+ .ARM.attributes
+                0x00000077       0x2d ./Core/Src/encoder.o
+ .ARM.attributes
+                0x000000a4       0x2d ./Core/Src/hc05.o
+ .ARM.attributes
+                0x000000d1       0x2d ./Core/Src/i2c.o
+ .ARM.attributes
+                0x000000fe       0x2d ./Core/Src/io_device.o
+ .ARM.attributes
+                0x0000012b       0x2d ./Core/Src/main.o
+ .ARM.attributes
+                0x00000158       0x2d ./Core/Src/motor.o
+ .ARM.attributes
+                0x00000185       0x2d ./Core/Src/mpu6500.o
+ .ARM.attributes
+                0x000001b2       0x2d ./Core/Src/oled1306.o
+ .ARM.attributes
+                0x000001df       0x2d ./Core/Src/pid.o
+ .ARM.attributes
+                0x0000020c       0x2d ./Core/Src/stm32f1xx_it.o
+ .ARM.attributes
+                0x00000239       0x2d ./Core/Src/system_stm32f1xx.o
+ .ARM.attributes
+                0x00000266       0x2d ./Core/Src/uart.o
+ .ARM.attributes
+                0x00000293       0x2d ./Core/Src/ultrasonic.o
+ .ARM.attributes
+                0x000002c0       0x21 ./Core/Startup/startup_stm32f103c8tx.o
+ .ARM.attributes
+                0x000002e1       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .ARM.attributes
+                0x0000030e       0x2d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+ .ARM.attributes
+                0x0000033b       0x1d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
+ .ARM.attributes
+                0x00000358       0x1d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
+ .ARM.attributes
+                0x00000375       0x1d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
+ .ARM.attributes
+                0x00000392       0x1d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixsfsi.o)
+ .ARM.attributes
+                0x000003af       0x1d E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtn.o
+OUTPUT(adas.elf elf32-littlearm)
+LOAD linker stubs
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a
+LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a
+
+.debug_info     0x00000000     0x3911
+ .debug_info    0x00000000      0x864 ./Core/Src/delay.o
+ .debug_info    0x00000864      0x2fb ./Core/Src/encoder.o
+ .debug_info    0x00000b5f      0x21d ./Core/Src/hc05.o
+ .debug_info    0x00000d7c      0x358 ./Core/Src/i2c.o
+ .debug_info    0x000010d4      0x221 ./Core/Src/io_device.o
+ .debug_info    0x000012f5      0x900 ./Core/Src/main.o
+ .debug_info    0x00001bf5      0x329 ./Core/Src/motor.o
+ .debug_info    0x00001f1e      0x35a ./Core/Src/mpu6500.o
+ .debug_info    0x00002278      0x38d ./Core/Src/oled1306.o
+ .debug_info    0x00002605      0x1f3 ./Core/Src/pid.o
+ .debug_info    0x000027f8      0x10d ./Core/Src/stm32f1xx_it.o
+ .debug_info    0x00002905      0x21b ./Core/Src/system_stm32f1xx.o
+ .debug_info    0x00002b20      0x617 ./Core/Src/uart.o
+ .debug_info    0x00003137      0x7aa ./Core/Src/ultrasonic.o
+ .debug_info    0x000038e1       0x30 ./Core/Startup/startup_stm32f103c8tx.o
+
+.debug_abbrev   0x00000000     0x1282
+ .debug_abbrev  0x00000000      0x1e6 ./Core/Src/delay.o
+ .debug_abbrev  0x000001e6       0xca ./Core/Src/encoder.o
+ .debug_abbrev  0x000002b0      0x13b ./Core/Src/hc05.o
+ .debug_abbrev  0x000003eb      0x120 ./Core/Src/i2c.o
+ .debug_abbrev  0x0000050b       0xe4 ./Core/Src/io_device.o
+ .debug_abbrev  0x000005ef      0x22e ./Core/Src/main.o
+ .debug_abbrev  0x0000081d      0x107 ./Core/Src/motor.o
+ .debug_abbrev  0x00000924      0x145 ./Core/Src/mpu6500.o
+ .debug_abbrev  0x00000a69      0x140 ./Core/Src/oled1306.o
+ .debug_abbrev  0x00000ba9      0x101 ./Core/Src/pid.o
+ .debug_abbrev  0x00000caa       0x47 ./Core/Src/stm32f1xx_it.o
+ .debug_abbrev  0x00000cf1      0x13f ./Core/Src/system_stm32f1xx.o
+ .debug_abbrev  0x00000e30      0x1f5 ./Core/Src/uart.o
+ .debug_abbrev  0x00001025      0x239 ./Core/Src/ultrasonic.o
+ .debug_abbrev  0x0000125e       0x24 ./Core/Startup/startup_stm32f103c8tx.o
+
+.debug_aranges  0x00000000      0x368
+ .debug_aranges
+                0x00000000       0x58 ./Core/Src/delay.o
+ .debug_aranges
+                0x00000058       0x28 ./Core/Src/encoder.o
+ .debug_aranges
+                0x00000080       0x28 ./Core/Src/hc05.o
+ .debug_aranges
+                0x000000a8       0x30 ./Core/Src/i2c.o
+ .debug_aranges
+                0x000000d8       0x30 ./Core/Src/io_device.o
+ .debug_aranges
+                0x00000108       0x38 ./Core/Src/main.o
+ .debug_aranges
+                0x00000140       0x38 ./Core/Src/motor.o
+ .debug_aranges
+                0x00000178       0x38 ./Core/Src/mpu6500.o
+ .debug_aranges
+                0x000001b0       0x50 ./Core/Src/oled1306.o
+ .debug_aranges
+                0x00000200       0x30 ./Core/Src/pid.o
+ .debug_aranges
+                0x00000230       0x58 ./Core/Src/stm32f1xx_it.o
+ .debug_aranges
+                0x00000288       0x28 ./Core/Src/system_stm32f1xx.o
+ .debug_aranges
+                0x000002b0       0x48 ./Core/Src/uart.o
+ .debug_aranges
+                0x000002f8       0x48 ./Core/Src/ultrasonic.o
+ .debug_aranges
+                0x00000340       0x28 ./Core/Startup/startup_stm32f103c8tx.o
+
+.debug_rnglists
+                0x00000000      0x25c
+ .debug_rnglists
+                0x00000000       0x3d ./Core/Src/delay.o
+ .debug_rnglists
+                0x0000003d       0x1a ./Core/Src/encoder.o
+ .debug_rnglists
+                0x00000057       0x1b ./Core/Src/hc05.o
+ .debug_rnglists
+                0x00000072       0x22 ./Core/Src/i2c.o
+ .debug_rnglists
+                0x00000094       0x20 ./Core/Src/io_device.o
+ .debug_rnglists
+                0x000000b4       0x29 ./Core/Src/main.o
+ .debug_rnglists
+                0x000000dd       0x27 ./Core/Src/motor.o
+ .debug_rnglists
+                0x00000104       0x29 ./Core/Src/mpu6500.o
+ .debug_rnglists
+                0x0000012d       0x39 ./Core/Src/oled1306.o
+ .debug_rnglists
+                0x00000166       0x20 ./Core/Src/pid.o
+ .debug_rnglists
+                0x00000186       0x3d ./Core/Src/stm32f1xx_it.o
+ .debug_rnglists
+                0x000001c3       0x1a ./Core/Src/system_stm32f1xx.o
+ .debug_rnglists
+                0x000001dd       0x32 ./Core/Src/uart.o
+ .debug_rnglists
+                0x0000020f       0x34 ./Core/Src/ultrasonic.o
+ .debug_rnglists
+                0x00000243       0x19 ./Core/Startup/startup_stm32f103c8tx.o
+
+.debug_macro    0x00000000    0x11f03
+ .debug_macro   0x00000000      0x185 ./Core/Src/delay.o
+ .debug_macro   0x00000185      0xacc ./Core/Src/delay.o
+ .debug_macro   0x00000c51       0x2e ./Core/Src/delay.o
+ .debug_macro   0x00000c7f       0x22 ./Core/Src/delay.o
+ .debug_macro   0x00000ca1       0x22 ./Core/Src/delay.o
+ .debug_macro   0x00000cc3       0x8e ./Core/Src/delay.o
+ .debug_macro   0x00000d51       0x51 ./Core/Src/delay.o
+ .debug_macro   0x00000da2      0x103 ./Core/Src/delay.o
+ .debug_macro   0x00000ea5       0x6a ./Core/Src/delay.o
+ .debug_macro   0x00000f0f      0x1df ./Core/Src/delay.o
+ .debug_macro   0x000010ee       0x1c ./Core/Src/delay.o
+ .debug_macro   0x0000110a       0x22 ./Core/Src/delay.o
+ .debug_macro   0x0000112c       0xbd ./Core/Src/delay.o
+ .debug_macro   0x000011e9      0xd23 ./Core/Src/delay.o
+ .debug_macro   0x00001f0c     0xe09e ./Core/Src/delay.o
+ .debug_macro   0x0000ffaa       0x6d ./Core/Src/delay.o
+ .debug_macro   0x00010017       0x61 ./Core/Src/delay.o
+ .debug_macro   0x00010078       0x24 ./Core/Src/delay.o
+ .debug_macro   0x0001009c       0x43 ./Core/Src/delay.o
+ .debug_macro   0x000100df       0x34 ./Core/Src/delay.o
+ .debug_macro   0x00010113      0x190 ./Core/Src/delay.o
+ .debug_macro   0x000102a3      0x370 ./Core/Src/delay.o
+ .debug_macro   0x00010613       0x16 ./Core/Src/delay.o
+ .debug_macro   0x00010629       0x4a ./Core/Src/delay.o
+ .debug_macro   0x00010673       0x34 ./Core/Src/delay.o
+ .debug_macro   0x000106a7       0x10 ./Core/Src/delay.o
+ .debug_macro   0x000106b7       0x58 ./Core/Src/delay.o
+ .debug_macro   0x0001070f       0x8e ./Core/Src/delay.o
+ .debug_macro   0x0001079d       0x1c ./Core/Src/delay.o
+ .debug_macro   0x000107b9      0x185 ./Core/Src/delay.o
+ .debug_macro   0x0001093e      0x19b ./Core/Src/delay.o
+ .debug_macro   0x00010ad9       0x94 ./Core/Src/delay.o
+ .debug_macro   0x00010b6d       0xc6 ./Core/Src/encoder.o
+ .debug_macro   0x00010c33      0x1c5 ./Core/Src/hc05.o
+ .debug_macro   0x00010df8      0x1a4 ./Core/Src/i2c.o
+ .debug_macro   0x00010f9c       0x16 ./Core/Src/i2c.o
+ .debug_macro   0x00010fb2      0x185 ./Core/Src/io_device.o
+ .debug_macro   0x00011137      0x226 ./Core/Src/main.o
+ .debug_macro   0x0001135d       0x16 ./Core/Src/main.o
+ .debug_macro   0x00011373       0x3c ./Core/Src/main.o
+ .debug_macro   0x000113af       0x16 ./Core/Src/main.o
+ .debug_macro   0x000113c5       0x29 ./Core/Src/main.o
+ .debug_macro   0x000113ee      0x185 ./Core/Src/motor.o
+ .debug_macro   0x00011573      0x19c ./Core/Src/mpu6500.o
+ .debug_macro   0x0001170f      0x1c8 ./Core/Src/oled1306.o
+ .debug_macro   0x000118d7       0x16 ./Core/Src/oled1306.o
+ .debug_macro   0x000118ed       0x20 ./Core/Src/oled1306.o
+ .debug_macro   0x0001190d       0x6d ./Core/Src/pid.o
+ .debug_macro   0x0001197a      0x18f ./Core/Src/stm32f1xx_it.o
+ .debug_macro   0x00011b09       0xc8 ./Core/Src/system_stm32f1xx.o
+ .debug_macro   0x00011bd1      0x185 ./Core/Src/uart.o
+ .debug_macro   0x00011d56      0x1ad ./Core/Src/ultrasonic.o
+
+.debug_line     0x00000000     0x6aea
+ .debug_line    0x00000000      0x761 ./Core/Src/delay.o
+ .debug_line    0x00000761      0x558 ./Core/Src/encoder.o
+ .debug_line    0x00000cb9      0x6ff ./Core/Src/hc05.o
+ .debug_line    0x000013b8      0xa64 ./Core/Src/i2c.o
+ .debug_line    0x00001e1c      0x6f8 ./Core/Src/io_device.o
+ .debug_line    0x00002514      0xcae ./Core/Src/main.o
+ .debug_line    0x000031c2      0x76e ./Core/Src/motor.o
+ .debug_line    0x00003930      0x79e ./Core/Src/mpu6500.o
+ .debug_line    0x000040ce      0x82b ./Core/Src/oled1306.o
+ .debug_line    0x000048f9      0x4d5 ./Core/Src/pid.o
+ .debug_line    0x00004dce      0x6d5 ./Core/Src/stm32f1xx_it.o
+ .debug_line    0x000054a3      0x560 ./Core/Src/system_stm32f1xx.o
+ .debug_line    0x00005a03      0x75b ./Core/Src/uart.o
+ .debug_line    0x0000615e      0x914 ./Core/Src/ultrasonic.o
+ .debug_line    0x00006a72       0x78 ./Core/Startup/startup_stm32f103c8tx.o
+
+.debug_str      0x00000000    0x59172
+ .debug_str     0x00000000    0x59172 ./Core/Src/delay.o
+                              0x589e5 (size before relaxing)
+ .debug_str     0x00059172    0x5475c ./Core/Src/encoder.o
+ .debug_str     0x00059172    0x58641 ./Core/Src/hc05.o
+ .debug_str     0x00059172    0x58642 ./Core/Src/i2c.o
+ .debug_str     0x00059172    0x58587 ./Core/Src/io_device.o
+ .debug_str     0x00059172    0x58ae6 ./Core/Src/main.o
+ .debug_str     0x00059172    0x585c7 ./Core/Src/motor.o
+ .debug_str     0x00059172    0x5862a ./Core/Src/mpu6500.o
+ .debug_str     0x00059172    0x58663 ./Core/Src/oled1306.o
+ .debug_str     0x00059172     0x3de3 ./Core/Src/pid.o
+ .debug_str     0x00059172    0x5857c ./Core/Src/stm32f1xx_it.o
+ .debug_str     0x00059172    0x54762 ./Core/Src/system_stm32f1xx.o
+ .debug_str     0x00059172    0x5894b ./Core/Src/uart.o
+ .debug_str     0x00059172    0x58a94 ./Core/Src/ultrasonic.o
+ .debug_str     0x00059172       0x7c ./Core/Startup/startup_stm32f103c8tx.o
+
+.comment        0x00000000       0x43
+ .comment       0x00000000       0x43 ./Core/Src/delay.o
+                                 0x44 (size before relaxing)
+ .comment       0x00000043       0x44 ./Core/Src/encoder.o
+ .comment       0x00000043       0x44 ./Core/Src/hc05.o
+ .comment       0x00000043       0x44 ./Core/Src/i2c.o
+ .comment       0x00000043       0x44 ./Core/Src/io_device.o
+ .comment       0x00000043       0x44 ./Core/Src/main.o
+ .comment       0x00000043       0x44 ./Core/Src/motor.o
+ .comment       0x00000043       0x44 ./Core/Src/mpu6500.o
+ .comment       0x00000043       0x44 ./Core/Src/oled1306.o
+ .comment       0x00000043       0x44 ./Core/Src/pid.o
+ .comment       0x00000043       0x44 ./Core/Src/stm32f1xx_it.o
+ .comment       0x00000043       0x44 ./Core/Src/system_stm32f1xx.o
+ .comment       0x00000043       0x44 ./Core/Src/uart.o
+ .comment       0x00000043       0x44 ./Core/Src/ultrasonic.o
+
+.debug_frame    0x00000000      0xae0
+ .debug_frame   0x00000000      0x128 ./Core/Src/delay.o
+ .debug_frame   0x00000128       0x50 ./Core/Src/encoder.o
+ .debug_frame   0x00000178       0x50 ./Core/Src/hc05.o
+ .debug_frame   0x000001c8       0x7c ./Core/Src/i2c.o
+ .debug_frame   0x00000244       0x80 ./Core/Src/io_device.o
+ .debug_frame   0x000002c4       0x8c ./Core/Src/main.o
+ .debug_frame   0x00000350       0x9c ./Core/Src/motor.o
+ .debug_frame   0x000003ec       0xa0 ./Core/Src/mpu6500.o
+ .debug_frame   0x0000048c      0x108 ./Core/Src/oled1306.o
+ .debug_frame   0x00000594       0x88 ./Core/Src/pid.o
+ .debug_frame   0x0000061c       0xe8 ./Core/Src/stm32f1xx_it.o
+ .debug_frame   0x00000704       0x58 ./Core/Src/system_stm32f1xx.o
+ .debug_frame   0x0000075c       0xec ./Core/Src/uart.o
+ .debug_frame   0x00000848       0xdc ./Core/Src/ultrasonic.o
+ .debug_frame   0x00000924       0x20 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .debug_frame   0x00000944       0x2c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+ .debug_frame   0x00000970       0x4c E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
+ .debug_frame   0x000009bc       0x38 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
+ .debug_frame   0x000009f4       0xc8 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
+ .debug_frame   0x00000abc       0x24 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixsfsi.o)
+
+.debug_line_str
+                0x00000000       0x60
+ .debug_line_str
+                0x00000000       0x60 ./Core/Startup/startup_stm32f103c8tx.o

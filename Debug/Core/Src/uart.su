@@ -1,0 +1,6 @@
+../Drivers/CMSIS/Include/core_cm3.h:1511:22:__NVIC_EnableIRQ	16	static
+../Core/Src/uart.c:7:6:uart_init	24	static
+../Core/Src/uart.c:33:6:uart_send_char	16	static
+../Core/Src/uart.c:42:6:uart_send_str	16	static
+../Core/Src/uart.c:50:6:uart_send_num	40	static
+../Core/Src/uart.c:77:6:USART2_IRQHandler	4	static

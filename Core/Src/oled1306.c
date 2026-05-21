@@ -1,0 +1,150 @@
+#include "oled1306.h"
+#include "i2c.h"
+#include "delay.h"
+#include <string.h> // Dùng cho hàm memset
+
+// Biến cờ kiểm tra trạng thái OLED (0 = Lỗi đứt dây, 1 = Đang chạy tốt)
+static uint8_t oled_ok = 0;
+
+// Bộ đệm Frame Buffer (4 trang/dòng x 128 cột = 512 bytes)
+static uint8_t g_fb[4][128];
+
+// Hàm gửi lệnh đến OLED
+static void oled_cmd(uint8_t cmd)
+{
+    // Sử dụng MemAddr = 0x00 để báo cho OLED biết đây là Lệnh
+    I2C2_Mem_Write(OLED_ADDR, 0x00, &cmd, 1);
+}
+
+// Hàm khởi tạo màn hình
+void oled_init(void)
+{
+    delay_ms(100); // Chờ OLED ổn định nguồn sau khi cấp điện
+
+    const uint8_t init_cmds[] = {
+        0xAE, 0xD5, 0x80, 0xA8, 0x1F, 0xD3, 0x00, 0x40,
+        0x8D, 0x14, 0x20, 0x00, 0xA1, 0xC8, 0xDA, 0x02,
+        0x81, 0xCF, 0xD9, 0xF1, 0xDB, 0x40, 0xA4, 0xA6, 0xAF
+    };
+
+    // Gửi thử lệnh đầu tiên để check xem OLED có gắn trên mạch không
+    if (I2C2_Mem_Write(OLED_ADDR, 0x00, (uint8_t*)&init_cmds[0], 1) == I2C_OK)
+    {
+        oled_ok = 1; // Đánh dấu OLED đã kết nối thành công
+
+        // Gửi toàn bộ các lệnh khởi tạo còn lại
+        for(int i = 1; i < sizeof(init_cmds); i++) {
+            oled_cmd(init_cmds[i]);
+        }
+    }
+
+    oled_clear(); // Xóa sạch rác trong buffer
+}
+
+// Hàm đẩy dữ liệu ra màn hình (FLUSH)
+void oled_flush(void)
+{
+    if (!oled_ok) return; // Nếu đứt dây thì bỏ qua, tránh treo vi điều khiển
+
+    // Thiết lập vùng hiển thị (Cột 0->127, Page 0->3)
+    oled_cmd(0x21); oled_cmd(0); oled_cmd(127);
+    oled_cmd(0x22); oled_cmd(0); oled_cmd(3);
+
+    // Gửi cả bộ đệm 512 bytes chỉ bằng 1 Lệnh
+    // Sử dụng MemAddr = 0x40 để báo cho OLED biết đây là Dữ liệu (Pixel)
+    I2C2_Mem_Write(OLED_ADDR, 0x40, (uint8_t *)g_fb, 512);
+}
+
+void oled_clear(void)
+{
+    memset(g_fb, 0, sizeof(g_fb));
+}
+
+// Font chữ full số và chữ cái A-Z
+static const uint8_t F5[38][5] = {
+    {0x3E,0x51,0x49,0x45,0x3E}, // 0
+    {0x00,0x42,0x7F,0x40,0x00}, // 1
+    {0x42,0x61,0x51,0x49,0x46}, // 2
+    {0x21,0x41,0x45,0x4B,0x31}, // 3
+    {0x18,0x14,0x12,0x7F,0x10}, // 4
+    {0x27,0x45,0x45,0x45,0x39}, // 5
+    {0x3C,0x4A,0x49,0x49,0x30}, // 6
+    {0x01,0x71,0x09,0x05,0x03}, // 7
+    {0x36,0x49,0x49,0x49,0x36}, // 8
+    {0x06,0x49,0x49,0x29,0x1E}, // 9
+    {0x7E,0x11,0x11,0x11,0x7E}, // 10: A
+    {0x7F,0x49,0x49,0x49,0x36}, // 11: B
+    {0x3E,0x41,0x41,0x41,0x22}, // 12: C
+    {0x7F,0x41,0x41,0x22,0x1C}, // 13: D
+    {0x7F,0x49,0x49,0x49,0x41}, // 14: E
+    {0x7F,0x09,0x09,0x09,0x01}, // 15: F
+    {0x3E,0x41,0x49,0x49,0x7A}, // 16: G
+    {0x7F,0x08,0x08,0x08,0x7F}, // 17: H
+    {0x00,0x41,0x7F,0x41,0x00}, // 18: I
+    {0x20,0x40,0x41,0x3F,0x01}, // 19: J
+    {0x7F,0x08,0x14,0x22,0x41}, // 20: K
+    {0x7F,0x40,0x40,0x40,0x40}, // 21: L
+    {0x7F,0x02,0x0C,0x02,0x7F}, // 22: M
+    {0x7F,0x04,0x08,0x10,0x7F}, // 23: N
+    {0x3E,0x41,0x41,0x41,0x3E}, // 24: O
+    {0x7F,0x09,0x09,0x09,0x06}, // 25: P
+    {0x3E,0x41,0x51,0x21,0x5E}, // 26: Q
+    {0x7F,0x09,0x19,0x29,0x46}, // 27: R
+    {0x46,0x49,0x49,0x49,0x31}, // 28: S
+    {0x01,0x01,0x7F,0x01,0x01}, // 29: T
+    {0x3F,0x40,0x40,0x40,0x3F}, // 30: U
+    {0x1F,0x20,0x40,0x20,0x1F}, // 31: V
+    {0x3F,0x40,0x38,0x40,0x3F}, // 32: W
+    {0x63,0x14,0x08,0x14,0x63}, // 33: X
+    {0x07,0x08,0x70,0x08,0x07}, // 34: Y
+    {0x61,0x51,0x49,0x45,0x43}, // 35: Z
+    {0x00,0x00,0x00,0x00,0x00}, // 36: Space
+    {0x00,0x36,0x36,0x00,0x00}, // 37: Colon (:)
+};
+
+static void oled_char(uint8_t pg, uint8_t col, char c)
+{
+    uint8_t idx = 36; // Mặc định là dấu cách
+
+    if (c >= '0' && c <= '9') idx = c - '0';
+    else if (c >= 'A' && c <= 'Z') idx = 10 + c - 'A';
+    else if (c == ':') idx = 37;
+
+    if (col + 4 >= 128) return;
+
+    for (int i = 0; i < 5; i++) {
+        g_fb[pg][col + i] = F5[idx][i];
+    }
+}
+
+void oled_str(uint8_t pg, uint8_t col, const char *s)
+{
+    while (*s && col < 122) {
+        oled_char(pg, col, *s++);
+        col += 6;
+    }
+}
+
+void oled_num(uint8_t pg, uint8_t col, int32_t v)
+{
+    char buf[10];
+    int n = 0;
+
+    if (v == 0) buf[n++] = '0';
+
+    // Thuật toán tách số thành chuỗi
+    while (v > 0) {
+        buf[n++] = '0' + (v % 10);
+        v /= 10;
+    }
+
+    // Đảo ngược chuỗi (vì tách số từ cuối lên)
+    for (int i = 0, j = n - 1; i < j; i++, j--) {
+        char t = buf[i];
+        buf[i] = buf[j];
+        buf[j] = t;
+    }
+    buf[n] = 0; // Ký tự kết thúc chuỗi
+
+    oled_str(pg, col, buf);
+}

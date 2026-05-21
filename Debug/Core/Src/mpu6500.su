@@ -1,0 +1,4 @@
+../Core/Src/mpu6500.c:12:9:MPU6500_Init	16	static
+../Core/Src/mpu6500.c:45:6:MPU6500_Calibrate	24	static
+../Core/Src/mpu6500.c:63:6:MPU6500_UpdateYaw	32	static
+../Core/Src/mpu6500.c:87:6:MPU6500_Read_Gyro	32	static

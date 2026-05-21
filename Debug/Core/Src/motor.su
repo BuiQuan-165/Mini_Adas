@@ -1,0 +1,4 @@
+../Core/Src/motor.c:3:6:motor_init	4	static
+../Core/Src/motor.c:31:6:motor_drive	16	static
+../Core/Src/motor.c:50:6:motor_stop	4	static
+../Core/Src/motor.c:58:6:motor_emergency_abs	16	static

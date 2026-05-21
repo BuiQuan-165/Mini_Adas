@@ -23,7 +23,7 @@
 // Tốc độ động cơ
 #define SPEED_FULL 450U
 #define SPEED_HALF 300U
-#define SPEED_TURN 350U
+#define SPEED_TURN 300U
 #define SPEED_BACK 350U
 
 // Khoảng cách siêu âm
@@ -36,7 +36,7 @@
 #define DIST_MAX 400U
 
 // Khoảng cách lùi an toàn và phanh ABS
-#define BACK_ESCAPE_MS 15U
+#define BACK_ESCAPE_MS 300U
 #define ABS_BRAKE 25U
 
 // Địa chỉ I2C (Dịch trái 1 bit để sẵn sàng nạp vào thanh ghi DR)

@@ -15,11 +15,14 @@
 
 extern volatile uint8_t emergency_brake_flag;
 
+// Nếu muốn như cũ bị lỗi Build: Xóa dòng extern này đi.
+extern volatile uint8_t is_blind;
+
 // Biến quản lý thời gian di chuyển
 uint32_t t_brake = 0;
 static uint32_t turn_cooldown_timer = 0;
 
-// Biến bộ lọc chống nhiễu ảo siêu âm (thoáng liên tục 1 thời gian mới cho chạy nhanh)
+// Biến bộ lọc chống nhiễu ảo siêu âm
 static uint32_t safe_cooldown_timer = 0;
 
 // Biến xử lý lùi
@@ -32,7 +35,7 @@ static uint8_t is_waiting_sync = 0;
 
 static uint32_t blind_window_timer = 0;
 
-// Khởi tạo mặt nạ ABS bật sẵn ở mức 1 để an toàn tuyệt đối lúc mới cấp nguồn mạch
+// Khởi tạo mặt nạ ABS
 volatile uint8_t abs_mute = 1;
 
 RobotState_t robot_state = ROBOT_AUTONOMOUS;
@@ -41,7 +44,7 @@ PID_TypeDef yaw_pid;
 // state: biến trạng thái
 // 0: đi thẳng PID, tránh va chạm bên
 // 1: xoay 90 độ, lùi xe
-// 2: tạm dừng bánh tĩnh ổn định để chốt hướng đi thẳng mới
+// 2: tạm dừng bánh tĩnh ổn định
 // 3: khóa phanh abs lập tức
 volatile uint8_t state = 0;
 static uint8_t turn_dir = 0; // 1: trái, 2: phải, 3: lùi
@@ -173,23 +176,21 @@ int main(void)
 
                 if (state == 0)
                 {
-                	uint8_t in_blind_window = (millis() - blind_window_timer < 500);
-                    uint8_t danger_f = (df <= DIST_DANGER_F) && !in_blind_window;;
-                    uint8_t danger_l = (dl <= DIST_DANGER_L) && !in_blind_window;;
-                    uint8_t danger_r = (dr <= DIST_DANGER_R) && !in_blind_window;;
-                    uint8_t warning_f = (df <= DIST_WARNING_F) && !in_blind_window;;
-                    uint8_t warning_l = (dl <= DIST_WARNING_L) && !in_blind_window;;
-                    uint8_t warning_r = (dr <= DIST_WARNING_R) && !in_blind_window;;
+                    uint8_t in_blind_window = (millis() - blind_window_timer < 500);
+                    uint8_t danger_f = (df <= DIST_DANGER_F) && !in_blind_window;
+                    uint8_t danger_l = (dl <= DIST_DANGER_L) && !in_blind_window;
+                    uint8_t danger_r = (dr <= DIST_DANGER_R) && !in_blind_window;
+                    uint8_t warning_f = (df <= DIST_WARNING_F) && !in_blind_window;
+                    uint8_t warning_l = (dl <= DIST_WARNING_L) && !in_blind_window;
+                    uint8_t warning_r = (dr <= DIST_WARNING_R) && !in_blind_window;
                     uint8_t allow_turn = (millis() - turn_cooldown_timer >= 500);
 
-                    // Khóa ngắt ABS nếu: vừa quay đầu xong (<600ms) hoặc đang dạt biên, chống quét nhầm cảm biến
                     if ((millis() - turn_cooldown_timer <= 600) || warning_l || warning_r || danger_l || danger_r) {
                         abs_mute = 1;
                     } else {
                         abs_mute = 0;
                     }
 
-                    // Chốt thời gian hãm tốc (Triệt tiêu nhiễu ảo)
                     if (danger_f || danger_l || danger_r || warning_f || warning_l || warning_r) {
                         safe_cooldown_timer = millis();
                     }
@@ -202,6 +203,12 @@ int main(void)
                         turn_dir = 3;
                         back_escape_timer = 0;
                         alley_clear_flag = 0;
+
+                        // Reset PID và ép góc về 0 ngay trước khi lùi để xe lùi thẳng tắp.
+                        // Nếu muốn như cũ bị lùi vòng cung: Bôi đen xóa 3 dòng dưới đây đi.
+                        PID_Reset(&yaw_pid);
+                        yawAngle = 0.0f;
+                        yaw_pid.setpoint = 0.0f;
                     }
                     // Ưu tiên 2: Kẹt phía trước -> delay chờ cân bằng xe rồi xoay 90 độ
                     else if (danger_f && allow_turn)
@@ -228,7 +235,7 @@ int main(void)
                             }
                         }
                     }
-                    // Ưu tiên 3: Né sườn đa cấp độ -> Né xong PID tự nắn lại cho song song tường
+                    // Ưu tiên 3: Né sườn đa cấp độ
                     else if (danger_l || danger_r)
                     {
                         is_waiting_sync = 0;
@@ -242,7 +249,6 @@ int main(void)
                         int pwm_R = (int)SPEED_HALF - bias;
                         motor_drive(pwm_L, pwm_R);
 
-                        // Reset khâu dồn I để tránh xe bị gồng, giữ nguyên Setpoint để tí ra nắn lại thẳng
                         yaw_pid.integral = 0.0f;
                     }
                     // Đường thoáng: chạy thẳng PID
@@ -251,7 +257,6 @@ int main(void)
                         is_waiting_sync = 0;
                         float turn_offset = PID_Compute(&yaw_pid, yawAngle, dt);
 
-                        // Vẫn chưa thoáng liên tục 800ms (Đang bị nhiễu hoặc có rủi ro xa) -> Ghì tốc độ
                         if (millis() - safe_cooldown_timer < 800) {
                             led_set(0,1,0);
                             if (now % 500 < 100 && warning_f) buzzer_set(1); else buzzer_set(0);
@@ -260,7 +265,6 @@ int main(void)
                             int pwm_R = (int)SPEED_HALF - (int)(turn_offset * PID_DIR);
                             motor_drive(pwm_L, pwm_R);
                         }
-                        // Đường sạch hoàn toàn, thoát nhiễu -> Đèn xanh, phóng max tốc
                         else {
                             led_set(0,0,1);
                             buzzer_set(0);
@@ -274,11 +278,10 @@ int main(void)
                 // State: xoay hẻm cụt, lùi
                 else if (state == 1)
                 {
-                	is_blind = 1;
                     led_set(1,0,0);
                     buzzer_set(1);
 
-                    // Xử lý lùi thoát hẻm (Có PID la bàn giữ thẳng lái)
+                    // Xử lý lùi thoát hẻm (VẪN CẦN SIÊU ÂM ĐỂ DÒ HẺM)
                     if (turn_dir == 3)
                     {
                         float turn_offset = PID_Compute(&yaw_pid, yawAngle, dt);
@@ -307,60 +310,60 @@ int main(void)
                         }
                     }
 
-                    // Khóa xoay 90 độ bằng mpu6500 bằng giảm tốc
-                    if (turn_dir == 1 || turn_dir == 2)
-                    {
-                        yawAngle = 0.0f;
+                    // Khóa xoay 90 độ bằng mpu6500 với timeout chống treo
+					if (turn_dir == 1 || turn_dir == 2)
+					{
+						is_blind = 1;
+						df = 400; dl = 400; dr = 400;
 
-                        while (1)
-                        {
-                            MPU6500_UpdateYaw();
-                            float current_yaw = fabs(yawAngle);
-                            int current_speed;
+						yawAngle = 0.0f;
+						uint32_t turn_start_time = millis(); // Bấm giờ chống chết lâm sàng
 
-                            // Nếu góc < 60 độ: chạy full SPEED_TURN
-                            // Nếu góc >= 60 độ: chạy chậm (SPEED_TURN/3) để chuẩn bị dừng
-                            if (current_yaw < 60.0f) {
-                                current_speed = SPEED_TURN;
-                            } else {
-                                current_speed = SPEED_TURN / 3;
-                            }
+						while (1)
+						{
+							MPU6500_UpdateYaw();
+							float current_yaw = fabs(yawAngle);
+							int current_speed;
 
-                            if (turn_dir == 1) motor_drive(-current_speed, current_speed);
-                            else motor_drive(current_speed, -current_speed);
+							// Chạy full tốc độ lúc đầu
+							if (current_yaw < 60.0f) {
+								current_speed = SPEED_TURN;
+							}
+							// Giảm tốc nhưng không được yếu hơn 250 (Ngưỡng an toàn của N20)
+							else {
+								current_speed = 250;
+							}
 
-                            // Chốt phanh
-                            if (current_yaw >= 88.0f)
-                            {
-                                motor_stop();
-                                break;
-                            }
-                        }
-                        delay_ms(50);
-                        is_blind = 0;
-                        state = 2;
-                    }
+							if (turn_dir == 1) motor_drive(-current_speed, current_speed);
+							else motor_drive(current_speed, -current_speed);
+
+							// Đạt góc 88 độ hoặc kẹt quá 1500ms thì phải ngắt!
+							if (current_yaw >= 88.0f || (millis() - turn_start_time > 1500))
+							{
+								motor_stop();
+								break;
+							}
+						}
+						delay_ms(50);
+						is_blind = 0;
+						state = 2;
+					}
                 }
 
                 // Dừng để chốt hướng đi mới
                 else if (state == 2)
                 {
-                	is_blind = 0;
+                    is_blind = 0;
                     motor_stop();
                     delay_ms(150);
 
-                    // xóa sạch bộ nhớ nhiễu
                     safe_cooldown_timer = 0;
-
-                    // Mở cửa sổ mù 500ms để tránh siêu âm đọc sai lúc mới xoay xe
                     blind_window_timer = millis();
 
                     yaw_pid.setpoint = yawAngle;
                     PID_Reset(&yaw_pid);
 
                     turn_cooldown_timer = millis();
-
-                    // Race condition: tại thời điểm giao state
                     abs_mute = 1;
 
                     state = 0;

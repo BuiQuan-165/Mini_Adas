@@ -21,10 +21,10 @@
 #define PID_LIMIT 100.0f // Giới hạn bù PWM tối đa
 
 // Tốc độ động cơ
-#define SPEED_FULL 450U
+#define SPEED_FULL 400U
 #define SPEED_HALF 300U
 #define SPEED_TURN 300U
-#define SPEED_BACK 350U
+#define SPEED_BACK 300U
 
 // Khoảng cách siêu âm
 #define DIST_DANGER_F 15U
@@ -35,8 +35,8 @@
 #define DIST_WARNING_R 15U
 #define DIST_MAX 400U
 
-// Khoảng cách lùi an toàn và phanh ABS
-#define BACK_ESCAPE_MS 300U
+// Thời gian lùi an toàn và phanh ABS
+#define BACK_ESCAPE_MS 250U
 #define ABS_BRAKE 25U
 
 // Địa chỉ I2C (Dịch trái 1 bit để sẵn sàng nạp vào thanh ghi DR)

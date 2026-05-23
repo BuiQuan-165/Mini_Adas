@@ -338,7 +338,7 @@ int main(void)
 							else motor_drive(current_speed, -current_speed);
 
 							// Đạt góc 88 độ hoặc kẹt quá 1500ms thì phải ngắt!
-							if (current_yaw >= 88.0f || (millis() - turn_start_time > 1500))
+							if (current_yaw >= 83.0f || (millis() - turn_start_time > 1500))
 							{
 								motor_stop();
 								break;
@@ -357,7 +357,8 @@ int main(void)
                     motor_stop();
                     delay_ms(150);
 
-                    safe_cooldown_timer = 0;
+                    // Ép xe vào chế độ WARNING, trong ít nhất 800ms
+                    safe_cooldown_timer = millis();
                     blind_window_timer = millis();
 
                     yaw_pid.setpoint = yawAngle;

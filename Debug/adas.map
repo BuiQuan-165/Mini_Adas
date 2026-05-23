@@ -1361,7 +1361,7 @@ LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.ext
                 0x08000000                g_pfnVectors
                 0x0800010c                        . = ALIGN (0x4)
 
-.text           0x0800010c     0x2984
+.text           0x0800010c     0x2a1c
                 0x0800010c                        . = ALIGN (0x4)
  *(.text)
  .text          0x0800010c       0x40 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
@@ -1428,281 +1428,281 @@ LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.ext
                 0x080008c0       0xe0 ./Core/Src/encoder.o
                 0x080008c0                encoder_init
  .text.hc05_process_cmd
-                0x080009a0      0x1b4 ./Core/Src/hc05.o
+                0x080009a0      0x1b0 ./Core/Src/hc05.o
                 0x080009a0                hc05_process_cmd
  .text.hc05_send_telemetry
-                0x08000b54       0x94 ./Core/Src/hc05.o
-                0x08000b54                hc05_send_telemetry
+                0x08000b50       0x94 ./Core/Src/hc05.o
+                0x08000b50                hc05_send_telemetry
  .text.I2C2_Init
-                0x08000be8       0xc4 ./Core/Src/i2c.o
-                0x08000be8                I2C2_Init
+                0x08000be4       0xc4 ./Core/Src/i2c.o
+                0x08000be4                I2C2_Init
  .text.I2C2_Mem_Write
-                0x08000cac      0x158 ./Core/Src/i2c.o
-                0x08000cac                I2C2_Mem_Write
+                0x08000ca8      0x158 ./Core/Src/i2c.o
+                0x08000ca8                I2C2_Mem_Write
  .text.I2C2_Mem_Read
-                0x08000e04      0x234 ./Core/Src/i2c.o
-                0x08000e04                I2C2_Mem_Read
- .text.io_init  0x08001038       0x8c ./Core/Src/io_device.o
-                0x08001038                io_init
- .text.led_set  0x080010c4       0x54 ./Core/Src/io_device.o
-                0x080010c4                led_set
+                0x08000e00      0x234 ./Core/Src/i2c.o
+                0x08000e00                I2C2_Mem_Read
+ .text.io_init  0x08001034       0x8c ./Core/Src/io_device.o
+                0x08001034                io_init
+ .text.led_set  0x080010c0       0x54 ./Core/Src/io_device.o
+                0x080010c0                led_set
  .text.buzzer_set
-                0x08001118       0x2c ./Core/Src/io_device.o
-                0x08001118                buzzer_set
+                0x08001114       0x2c ./Core/Src/io_device.o
+                0x08001114                buzzer_set
  .text.Clock_Init_64MHz
-                0x08001144       0xa4 ./Core/Src/main.o
-                0x08001144                Clock_Init_64MHz
+                0x08001140       0xa4 ./Core/Src/main.o
+                0x08001140                Clock_Init_64MHz
  .text.I2C_FastMode_Config
-                0x080011e8       0x88 ./Core/Src/main.o
-                0x080011e8                I2C_FastMode_Config
+                0x080011e4       0x88 ./Core/Src/main.o
+                0x080011e4                I2C_FastMode_Config
  .text.update_oled_display
-                0x08001270      0x164 ./Core/Src/main.o
- .text.main     0x080013d4      0x7ac ./Core/Src/main.o
-                0x080013d4                main
+                0x0800126c      0x164 ./Core/Src/main.o
+ .text.main     0x080013d0      0x7ac ./Core/Src/main.o
+                0x080013d0                main
  .text.motor_init
-                0x08001b80       0xac ./Core/Src/motor.o
-                0x08001b80                motor_init
+                0x08001b7c       0xac ./Core/Src/motor.o
+                0x08001b7c                motor_init
  .text.motor_drive
-                0x08001c2c       0xa4 ./Core/Src/motor.o
-                0x08001c2c                motor_drive
+                0x08001c28       0xa4 ./Core/Src/motor.o
+                0x08001c28                motor_drive
  .text.motor_stop
-                0x08001cd0       0x30 ./Core/Src/motor.o
-                0x08001cd0                motor_stop
+                0x08001ccc       0x30 ./Core/Src/motor.o
+                0x08001ccc                motor_stop
  .text.motor_emergency_abs
-                0x08001d00       0x38 ./Core/Src/motor.o
-                0x08001d00                motor_emergency_abs
+                0x08001cfc       0x38 ./Core/Src/motor.o
+                0x08001cfc                motor_emergency_abs
  .text.MPU6500_Init
-                0x08001d38       0x80 ./Core/Src/mpu6500.o
-                0x08001d38                MPU6500_Init
+                0x08001d34       0x80 ./Core/Src/mpu6500.o
+                0x08001d34                MPU6500_Init
  .text.MPU6500_Calibrate
-                0x08001db8       0x90 ./Core/Src/mpu6500.o
-                0x08001db8                MPU6500_Calibrate
+                0x08001db4       0x90 ./Core/Src/mpu6500.o
+                0x08001db4                MPU6500_Calibrate
  .text.MPU6500_UpdateYaw
-                0x08001e48       0xec ./Core/Src/mpu6500.o
-                0x08001e48                MPU6500_UpdateYaw
+                0x08001e44       0xec ./Core/Src/mpu6500.o
+                0x08001e44                MPU6500_UpdateYaw
  .text.oled_cmd
-                0x08001f34       0x1e ./Core/Src/oled1306.o
- *fill*         0x08001f52        0x2 
+                0x08001f30       0x1e ./Core/Src/oled1306.o
+ *fill*         0x08001f4e        0x2 
  .text.oled_init
-                0x08001f54       0x6c ./Core/Src/oled1306.o
-                0x08001f54                oled_init
+                0x08001f50       0x6c ./Core/Src/oled1306.o
+                0x08001f50                oled_init
  .text.oled_flush
-                0x08001fc0       0x4c ./Core/Src/oled1306.o
-                0x08001fc0                oled_flush
+                0x08001fbc       0x4c ./Core/Src/oled1306.o
+                0x08001fbc                oled_flush
  .text.oled_clear
-                0x0800200c       0x18 ./Core/Src/oled1306.o
-                0x0800200c                oled_clear
+                0x08002008       0x18 ./Core/Src/oled1306.o
+                0x08002008                oled_clear
  .text.oled_char
-                0x08002024       0x9c ./Core/Src/oled1306.o
+                0x08002020       0x9c ./Core/Src/oled1306.o
  .text.oled_str
-                0x080020c0       0x40 ./Core/Src/oled1306.o
-                0x080020c0                oled_str
+                0x080020bc       0x40 ./Core/Src/oled1306.o
+                0x080020bc                oled_str
  .text.oled_num
-                0x08002100       0xe4 ./Core/Src/oled1306.o
-                0x08002100                oled_num
+                0x080020fc       0xe4 ./Core/Src/oled1306.o
+                0x080020fc                oled_num
  .text.PID_Init
-                0x080021e4       0x52 ./Core/Src/pid.o
-                0x080021e4                PID_Init
+                0x080021e0       0x52 ./Core/Src/pid.o
+                0x080021e0                PID_Init
  .text.PID_Reset
-                0x08002236       0x22 ./Core/Src/pid.o
-                0x08002236                PID_Reset
+                0x08002232       0x22 ./Core/Src/pid.o
+                0x08002232                PID_Reset
  .text.PID_Compute
-                0x08002258      0x12c ./Core/Src/pid.o
-                0x08002258                PID_Compute
+                0x08002254      0x12c ./Core/Src/pid.o
+                0x08002254                PID_Compute
  .text.NMI_Handler
-                0x08002384        0x8 ./Core/Src/stm32f1xx_it.o
-                0x08002384                NMI_Handler
+                0x08002380        0x8 ./Core/Src/stm32f1xx_it.o
+                0x08002380                NMI_Handler
  .text.HardFault_Handler
-                0x0800238c        0x8 ./Core/Src/stm32f1xx_it.o
-                0x0800238c                HardFault_Handler
+                0x08002388        0x8 ./Core/Src/stm32f1xx_it.o
+                0x08002388                HardFault_Handler
  .text.MemManage_Handler
-                0x08002394        0x8 ./Core/Src/stm32f1xx_it.o
-                0x08002394                MemManage_Handler
+                0x08002390        0x8 ./Core/Src/stm32f1xx_it.o
+                0x08002390                MemManage_Handler
  .text.BusFault_Handler
-                0x0800239c        0x8 ./Core/Src/stm32f1xx_it.o
-                0x0800239c                BusFault_Handler
+                0x08002398        0x8 ./Core/Src/stm32f1xx_it.o
+                0x08002398                BusFault_Handler
  .text.UsageFault_Handler
-                0x080023a4        0x8 ./Core/Src/stm32f1xx_it.o
-                0x080023a4                UsageFault_Handler
+                0x080023a0        0x8 ./Core/Src/stm32f1xx_it.o
+                0x080023a0                UsageFault_Handler
  .text.SVC_Handler
-                0x080023ac        0xc ./Core/Src/stm32f1xx_it.o
-                0x080023ac                SVC_Handler
+                0x080023a8        0xc ./Core/Src/stm32f1xx_it.o
+                0x080023a8                SVC_Handler
  .text.DebugMon_Handler
-                0x080023b8        0xc ./Core/Src/stm32f1xx_it.o
-                0x080023b8                DebugMon_Handler
+                0x080023b4        0xc ./Core/Src/stm32f1xx_it.o
+                0x080023b4                DebugMon_Handler
  .text.PendSV_Handler
-                0x080023c4        0xc ./Core/Src/stm32f1xx_it.o
-                0x080023c4                PendSV_Handler
+                0x080023c0        0xc ./Core/Src/stm32f1xx_it.o
+                0x080023c0                PendSV_Handler
  .text.SystemInit
-                0x080023d0        0xc ./Core/Src/system_stm32f1xx.o
-                0x080023d0                SystemInit
+                0x080023cc        0xc ./Core/Src/system_stm32f1xx.o
+                0x080023cc                SystemInit
  .text.__NVIC_EnableIRQ
-                0x080023dc       0x38 ./Core/Src/uart.o
+                0x080023d8       0x38 ./Core/Src/uart.o
  .text.uart_init
-                0x08002414       0x78 ./Core/Src/uart.o
-                0x08002414                uart_init
+                0x08002410       0x78 ./Core/Src/uart.o
+                0x08002410                uart_init
  .text.uart_send_char
-                0x0800248c       0x2c ./Core/Src/uart.o
-                0x0800248c                uart_send_char
+                0x08002488       0x2c ./Core/Src/uart.o
+                0x08002488                uart_send_char
  .text.uart_send_str
-                0x080024b8       0x2a ./Core/Src/uart.o
-                0x080024b8                uart_send_str
- *fill*         0x080024e2        0x2 
+                0x080024b4       0x2a ./Core/Src/uart.o
+                0x080024b4                uart_send_str
+ *fill*         0x080024de        0x2 
  .text.uart_send_num
-                0x080024e4       0xac ./Core/Src/uart.o
-                0x080024e4                uart_send_num
+                0x080024e0       0xac ./Core/Src/uart.o
+                0x080024e0                uart_send_num
  .text.USART2_IRQHandler
-                0x08002590       0x34 ./Core/Src/uart.o
-                0x08002590                USART2_IRQHandler
+                0x0800258c       0x34 ./Core/Src/uart.o
+                0x0800258c                USART2_IRQHandler
  .text.__NVIC_EnableIRQ
-                0x080025c4       0x38 ./Core/Src/ultrasonic.o
+                0x080025c0       0x38 ./Core/Src/ultrasonic.o
  .text.ultrasonic_init
-                0x080025fc       0xc0 ./Core/Src/ultrasonic.o
-                0x080025fc                ultrasonic_init
+                0x080025f8       0xc0 ./Core/Src/ultrasonic.o
+                0x080025f8                ultrasonic_init
  .text.trig_sensor
-                0x080026bc       0x64 ./Core/Src/ultrasonic.o
+                0x080026b8       0x64 ./Core/Src/ultrasonic.o
  .text.ultrasonic_update_non_blocking
-                0x08002720       0x64 ./Core/Src/ultrasonic.o
-                0x08002720                ultrasonic_update_non_blocking
+                0x0800271c       0x64 ./Core/Src/ultrasonic.o
+                0x0800271c                ultrasonic_update_non_blocking
  .text.EXTI9_5_IRQHandler
-                0x08002784      0x1a4 ./Core/Src/ultrasonic.o
-                0x08002784                EXTI9_5_IRQHandler
+                0x08002780      0x230 ./Core/Src/ultrasonic.o
+                0x08002780                EXTI9_5_IRQHandler
  .text.EXTI15_10_IRQHandler
-                0x08002928       0xac ./Core/Src/ultrasonic.o
-                0x08002928                EXTI15_10_IRQHandler
+                0x080029b0       0xbc ./Core/Src/ultrasonic.o
+                0x080029b0                EXTI15_10_IRQHandler
  .text.Reset_Handler
-                0x080029d4       0x48 ./Core/Startup/startup_stm32f103c8tx.o
-                0x080029d4                Reset_Handler
+                0x08002a6c       0x48 ./Core/Startup/startup_stm32f103c8tx.o
+                0x08002a6c                Reset_Handler
  .text.Default_Handler
-                0x08002a1c        0x2 ./Core/Startup/startup_stm32f103c8tx.o
-                0x08002a1c                RTC_Alarm_IRQHandler
-                0x08002a1c                EXTI2_IRQHandler
-                0x08002a1c                TIM1_CC_IRQHandler
-                0x08002a1c                PVD_IRQHandler
-                0x08002a1c                EXTI3_IRQHandler
-                0x08002a1c                EXTI0_IRQHandler
-                0x08002a1c                I2C2_EV_IRQHandler
-                0x08002a1c                ADC1_2_IRQHandler
-                0x08002a1c                SPI1_IRQHandler
-                0x08002a1c                TAMPER_IRQHandler
-                0x08002a1c                DMA1_Channel4_IRQHandler
-                0x08002a1c                USART3_IRQHandler
-                0x08002a1c                RTC_IRQHandler
-                0x08002a1c                DMA1_Channel7_IRQHandler
-                0x08002a1c                CAN1_RX1_IRQHandler
-                0x08002a1c                TIM4_IRQHandler
-                0x08002a1c                I2C1_EV_IRQHandler
-                0x08002a1c                DMA1_Channel6_IRQHandler
-                0x08002a1c                TIM3_IRQHandler
-                0x08002a1c                RCC_IRQHandler
-                0x08002a1c                TIM1_TRG_COM_IRQHandler
-                0x08002a1c                DMA1_Channel1_IRQHandler
-                0x08002a1c                Default_Handler
-                0x08002a1c                SPI2_IRQHandler
-                0x08002a1c                DMA1_Channel5_IRQHandler
-                0x08002a1c                EXTI4_IRQHandler
-                0x08002a1c                USB_LP_CAN1_RX0_IRQHandler
-                0x08002a1c                USB_HP_CAN1_TX_IRQHandler
-                0x08002a1c                DMA1_Channel3_IRQHandler
-                0x08002a1c                TIM1_UP_IRQHandler
-                0x08002a1c                WWDG_IRQHandler
-                0x08002a1c                TIM2_IRQHandler
-                0x08002a1c                TIM1_BRK_IRQHandler
-                0x08002a1c                EXTI1_IRQHandler
-                0x08002a1c                I2C2_ER_IRQHandler
-                0x08002a1c                DMA1_Channel2_IRQHandler
-                0x08002a1c                CAN1_SCE_IRQHandler
-                0x08002a1c                FLASH_IRQHandler
-                0x08002a1c                USART1_IRQHandler
-                0x08002a1c                I2C1_ER_IRQHandler
-                0x08002a1c                USBWakeUp_IRQHandler
- .text.memset   0x08002a1e       0x10 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
-                0x08002a1e                memset
- *fill*         0x08002a2e        0x2 
+                0x08002ab4        0x2 ./Core/Startup/startup_stm32f103c8tx.o
+                0x08002ab4                RTC_Alarm_IRQHandler
+                0x08002ab4                EXTI2_IRQHandler
+                0x08002ab4                TIM1_CC_IRQHandler
+                0x08002ab4                PVD_IRQHandler
+                0x08002ab4                EXTI3_IRQHandler
+                0x08002ab4                EXTI0_IRQHandler
+                0x08002ab4                I2C2_EV_IRQHandler
+                0x08002ab4                ADC1_2_IRQHandler
+                0x08002ab4                SPI1_IRQHandler
+                0x08002ab4                TAMPER_IRQHandler
+                0x08002ab4                DMA1_Channel4_IRQHandler
+                0x08002ab4                USART3_IRQHandler
+                0x08002ab4                RTC_IRQHandler
+                0x08002ab4                DMA1_Channel7_IRQHandler
+                0x08002ab4                CAN1_RX1_IRQHandler
+                0x08002ab4                TIM4_IRQHandler
+                0x08002ab4                I2C1_EV_IRQHandler
+                0x08002ab4                DMA1_Channel6_IRQHandler
+                0x08002ab4                TIM3_IRQHandler
+                0x08002ab4                RCC_IRQHandler
+                0x08002ab4                TIM1_TRG_COM_IRQHandler
+                0x08002ab4                DMA1_Channel1_IRQHandler
+                0x08002ab4                Default_Handler
+                0x08002ab4                SPI2_IRQHandler
+                0x08002ab4                DMA1_Channel5_IRQHandler
+                0x08002ab4                EXTI4_IRQHandler
+                0x08002ab4                USB_LP_CAN1_RX0_IRQHandler
+                0x08002ab4                USB_HP_CAN1_TX_IRQHandler
+                0x08002ab4                DMA1_Channel3_IRQHandler
+                0x08002ab4                TIM1_UP_IRQHandler
+                0x08002ab4                WWDG_IRQHandler
+                0x08002ab4                TIM2_IRQHandler
+                0x08002ab4                TIM1_BRK_IRQHandler
+                0x08002ab4                EXTI1_IRQHandler
+                0x08002ab4                I2C2_ER_IRQHandler
+                0x08002ab4                DMA1_Channel2_IRQHandler
+                0x08002ab4                CAN1_SCE_IRQHandler
+                0x08002ab4                FLASH_IRQHandler
+                0x08002ab4                USART1_IRQHandler
+                0x08002ab4                I2C1_ER_IRQHandler
+                0x08002ab4                USBWakeUp_IRQHandler
+ .text.memset   0x08002ab6       0x10 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+                0x08002ab6                memset
+ *fill*         0x08002ac6        0x2 
  .text.__libc_init_array
-                0x08002a30       0x48 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
-                0x08002a30                __libc_init_array
+                0x08002ac8       0x48 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+                0x08002ac8                __libc_init_array
  *(.glue_7)
- .glue_7        0x08002a78        0x0 linker stubs
+ .glue_7        0x08002b10        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x08002a78        0x0 linker stubs
+ .glue_7t       0x08002b10        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x08002a78        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+ .eh_frame      0x08002b10        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
  *(.init)
- .init          0x08002a78        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crti.o
-                0x08002a78                _init
- .init          0x08002a7c        0x8 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtn.o
+ .init          0x08002b10        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crti.o
+                0x08002b10                _init
+ .init          0x08002b14        0x8 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtn.o
  *(.fini)
- .fini          0x08002a84        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crti.o
-                0x08002a84                _fini
- .fini          0x08002a88        0x8 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtn.o
-                0x08002a90                        . = ALIGN (0x4)
-                0x08002a90                        _etext = .
+ .fini          0x08002b1c        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crti.o
+                0x08002b1c                _fini
+ .fini          0x08002b20        0x8 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtn.o
+                0x08002b28                        . = ALIGN (0x4)
+                0x08002b28                        _etext = .
 
-.vfp11_veneer   0x08002a90        0x0
- .vfp11_veneer  0x08002a90        0x0 linker stubs
+.vfp11_veneer   0x08002b28        0x0
+ .vfp11_veneer  0x08002b28        0x0 linker stubs
 
-.v4_bx          0x08002a90        0x0
- .v4_bx         0x08002a90        0x0 linker stubs
+.v4_bx          0x08002b28        0x0
+ .v4_bx         0x08002b28        0x0 linker stubs
 
-.iplt           0x08002a90        0x0
- .iplt          0x08002a90        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+.iplt           0x08002b28        0x0
+ .iplt          0x08002b28        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
 
-.rodata         0x08002a90      0x1d0
-                0x08002a90                        . = ALIGN (0x4)
+.rodata         0x08002b28      0x1d0
+                0x08002b28                        . = ALIGN (0x4)
  *(.rodata)
- .rodata        0x08002a90       0x6d ./Core/Src/hc05.o
- *fill*         0x08002afd        0x3 
- .rodata        0x08002b00       0x84 ./Core/Src/main.o
- .rodata        0x08002b84       0x19 ./Core/Src/oled1306.o
+ .rodata        0x08002b28       0x6d ./Core/Src/hc05.o
+ *fill*         0x08002b95        0x3 
+ .rodata        0x08002b98       0x84 ./Core/Src/main.o
+ .rodata        0x08002c1c       0x19 ./Core/Src/oled1306.o
  *(.rodata*)
- *fill*         0x08002b9d        0x3 
- .rodata.F5     0x08002ba0       0xbe ./Core/Src/oled1306.o
-                0x08002c60                        . = ALIGN (0x4)
- *fill*         0x08002c5e        0x2 
+ *fill*         0x08002c35        0x3 
+ .rodata.F5     0x08002c38       0xbe ./Core/Src/oled1306.o
+                0x08002cf8                        . = ALIGN (0x4)
+ *fill*         0x08002cf6        0x2 
 
-.ARM.extab      0x08002c60        0x0
-                0x08002c60                        . = ALIGN (0x4)
+.ARM.extab      0x08002cf8        0x0
+                0x08002cf8                        . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x08002c60                        . = ALIGN (0x4)
+                0x08002cf8                        . = ALIGN (0x4)
 
-.ARM            0x08002c60        0x0
-                0x08002c60                        . = ALIGN (0x4)
-                0x08002c60                        __exidx_start = .
+.ARM            0x08002cf8        0x0
+                0x08002cf8                        . = ALIGN (0x4)
+                0x08002cf8                        __exidx_start = .
  *(.ARM.exidx*)
-                0x08002c60                        __exidx_end = .
-                0x08002c60                        . = ALIGN (0x4)
+                0x08002cf8                        __exidx_end = .
+                0x08002cf8                        . = ALIGN (0x4)
 
-.preinit_array  0x08002c60        0x0
-                0x08002c60                        . = ALIGN (0x4)
-                0x08002c60                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x08002cf8        0x0
+                0x08002cf8                        . = ALIGN (0x4)
+                0x08002cf8                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x08002c60                        PROVIDE (__preinit_array_end = .)
-                0x08002c60                        . = ALIGN (0x4)
+                0x08002cf8                        PROVIDE (__preinit_array_end = .)
+                0x08002cf8                        . = ALIGN (0x4)
 
-.init_array     0x08002c60        0x4
-                0x08002c60                        . = ALIGN (0x4)
-                0x08002c60                        PROVIDE (__init_array_start = .)
+.init_array     0x08002cf8        0x4
+                0x08002cf8                        . = ALIGN (0x4)
+                0x08002cf8                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x08002c60        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
-                0x08002c64                        PROVIDE (__init_array_end = .)
-                0x08002c64                        . = ALIGN (0x4)
+ .init_array    0x08002cf8        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+                0x08002cfc                        PROVIDE (__init_array_end = .)
+                0x08002cfc                        . = ALIGN (0x4)
 
-.fini_array     0x08002c64        0x4
-                0x08002c64                        . = ALIGN (0x4)
+.fini_array     0x08002cfc        0x4
+                0x08002cfc                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x08002c64        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+ .fini_array    0x08002cfc        0x4 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x08002c68                        . = ALIGN (0x4)
-                0x08002c68                        _sidata = LOADADDR (.data)
+                0x08002d00                        . = ALIGN (0x4)
+                0x08002d00                        _sidata = LOADADDR (.data)
 
-.rel.dyn        0x08002c68        0x0
- .rel.iplt      0x08002c68        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
+.rel.dyn        0x08002d00        0x0
+ .rel.iplt      0x08002d00        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
 
-.data           0x20000000       0x14 load address 0x08002c68
+.data           0x20000000       0x14 load address 0x08002d00
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
@@ -1727,11 +1727,11 @@ LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.ext
                 0x20000014                        . = ALIGN (0x4)
                 0x20000014                        _edata = .
 
-.igot.plt       0x20000014        0x0 load address 0x08002c7c
+.igot.plt       0x20000014        0x0 load address 0x08002d14
  .igot.plt      0x20000014        0x0 E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp/crtbegin.o
                 0x20000014                        . = ALIGN (0x4)
 
-.bss            0x20000014      0x2a4 load address 0x08002c7c
+.bss            0x20000014      0x2ac load address 0x08002d14
                 0x20000014                        _sbss = .
                 0x20000014                        __bss_start__ = _sbss
  *(.bss)
@@ -1794,32 +1794,37 @@ LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.ext
  .bss.t0_f      0x200002a0        0x4 ./Core/Src/ultrasonic.o
  .bss.t0_r      0x200002a4        0x4 ./Core/Src/ultrasonic.o
  .bss.t0_l      0x200002a8        0x4 ./Core/Src/ultrasonic.o
- .bss.emergency_brake_flag
+ .bss.prev_blind_state
                 0x200002ac        0x1 ./Core/Src/ultrasonic.o
-                0x200002ac                emergency_brake_flag
- .bss.front_danger_counter
-                0x200002ad        0x1 ./Core/Src/ultrasonic.o
- *fill*         0x200002ae        0x2 
- .bss.last_trig_time.1
+ *fill*         0x200002ad        0x3 
+ .bss.turn_recover_timer
                 0x200002b0        0x4 ./Core/Src/ultrasonic.o
- .bss.sensor_idx.0
+ .bss.emergency_brake_flag
                 0x200002b4        0x1 ./Core/Src/ultrasonic.o
+                0x200002b4                emergency_brake_flag
+ .bss.front_danger_counter
+                0x200002b5        0x1 ./Core/Src/ultrasonic.o
+ *fill*         0x200002b6        0x2 
+ .bss.last_trig_time.1
+                0x200002b8        0x4 ./Core/Src/ultrasonic.o
+ .bss.sensor_idx.0
+                0x200002bc        0x1 ./Core/Src/ultrasonic.o
  *(COMMON)
-                0x200002b8                        . = ALIGN (0x4)
- *fill*         0x200002b5        0x3 
-                0x200002b8                        _ebss = .
-                0x200002b8                        __bss_end__ = _ebss
+                0x200002c0                        . = ALIGN (0x4)
+ *fill*         0x200002bd        0x3 
+                0x200002c0                        _ebss = .
+                0x200002c0                        __bss_end__ = _ebss
 
 ._user_heap_stack
-                0x200002b8      0x600 load address 0x08002c7c
-                0x200002b8                        . = ALIGN (0x8)
+                0x200002c0      0x600 load address 0x08002d14
+                0x200002c0                        . = ALIGN (0x8)
                 [!provide]                        PROVIDE (end = .)
-                0x200002b8                        PROVIDE (_end = .)
-                0x200004b8                        . = (. + _Min_Heap_Size)
- *fill*         0x200002b8      0x200 
-                0x200008b8                        . = (. + _Min_Stack_Size)
- *fill*         0x200004b8      0x400 
-                0x200008b8                        . = ALIGN (0x8)
+                0x200002c0                        PROVIDE (_end = .)
+                0x200004c0                        . = (. + _Min_Heap_Size)
+ *fill*         0x200002c0      0x200 
+                0x200008c0                        . = (. + _Min_Stack_Size)
+ *fill*         0x200004c0      0x400 
+                0x200008c0                        . = ALIGN (0x8)
 
 /DISCARD/
  libc.a(*)
@@ -1883,7 +1888,7 @@ LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.ext
 LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a
 LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7-m/nofp\libgcc.a
 
-.debug_info     0x00000000     0x392c
+.debug_info     0x00000000     0x3974
  .debug_info    0x00000000      0x864 ./Core/Src/delay.o
  .debug_info    0x00000864      0x2fb ./Core/Src/encoder.o
  .debug_info    0x00000b5f      0x21d ./Core/Src/hc05.o
@@ -1897,10 +1902,10 @@ LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.ext
  .debug_info    0x00002813      0x10d ./Core/Src/stm32f1xx_it.o
  .debug_info    0x00002920      0x21b ./Core/Src/system_stm32f1xx.o
  .debug_info    0x00002b3b      0x617 ./Core/Src/uart.o
- .debug_info    0x00003152      0x7aa ./Core/Src/ultrasonic.o
- .debug_info    0x000038fc       0x30 ./Core/Startup/startup_stm32f103c8tx.o
+ .debug_info    0x00003152      0x7f2 ./Core/Src/ultrasonic.o
+ .debug_info    0x00003944       0x30 ./Core/Startup/startup_stm32f103c8tx.o
 
-.debug_abbrev   0x00000000     0x1282
+.debug_abbrev   0x00000000     0x1289
  .debug_abbrev  0x00000000      0x1e6 ./Core/Src/delay.o
  .debug_abbrev  0x000001e6       0xca ./Core/Src/encoder.o
  .debug_abbrev  0x000002b0      0x13b ./Core/Src/hc05.o
@@ -1914,8 +1919,8 @@ LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.ext
  .debug_abbrev  0x00000caa       0x47 ./Core/Src/stm32f1xx_it.o
  .debug_abbrev  0x00000cf1      0x13f ./Core/Src/system_stm32f1xx.o
  .debug_abbrev  0x00000e30      0x1f5 ./Core/Src/uart.o
- .debug_abbrev  0x00001025      0x239 ./Core/Src/ultrasonic.o
- .debug_abbrev  0x0000125e       0x24 ./Core/Startup/startup_stm32f103c8tx.o
+ .debug_abbrev  0x00001025      0x240 ./Core/Src/ultrasonic.o
+ .debug_abbrev  0x00001265       0x24 ./Core/Startup/startup_stm32f103c8tx.o
 
 .debug_aranges  0x00000000      0x368
  .debug_aranges
@@ -1950,7 +1955,7 @@ LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.ext
                 0x00000340       0x28 ./Core/Startup/startup_stm32f103c8tx.o
 
 .debug_rnglists
-                0x00000000      0x25c
+                0x00000000      0x28c
  .debug_rnglists
                 0x00000000       0x3d ./Core/Src/delay.o
  .debug_rnglists
@@ -1978,9 +1983,9 @@ LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.ext
  .debug_rnglists
                 0x000001dd       0x32 ./Core/Src/uart.o
  .debug_rnglists
-                0x0000020f       0x34 ./Core/Src/ultrasonic.o
+                0x0000020f       0x64 ./Core/Src/ultrasonic.o
  .debug_rnglists
-                0x00000243       0x19 ./Core/Startup/startup_stm32f103c8tx.o
+                0x00000273       0x19 ./Core/Startup/startup_stm32f103c8tx.o
 
 .debug_macro    0x00000000    0x11f03
  .debug_macro   0x00000000      0x185 ./Core/Src/delay.o
@@ -2036,40 +2041,40 @@ LOAD E:/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.ext
  .debug_macro   0x00011bd1      0x185 ./Core/Src/uart.o
  .debug_macro   0x00011d56      0x1ad ./Core/Src/ultrasonic.o
 
-.debug_line     0x00000000     0x6b0c
+.debug_line     0x00000000     0x6bad
  .debug_line    0x00000000      0x761 ./Core/Src/delay.o
  .debug_line    0x00000761      0x558 ./Core/Src/encoder.o
  .debug_line    0x00000cb9      0x6ff ./Core/Src/hc05.o
  .debug_line    0x000013b8      0xa64 ./Core/Src/i2c.o
  .debug_line    0x00001e1c      0x6f8 ./Core/Src/io_device.o
- .debug_line    0x00002514      0xcd0 ./Core/Src/main.o
- .debug_line    0x000031e4      0x76e ./Core/Src/motor.o
- .debug_line    0x00003952      0x79e ./Core/Src/mpu6500.o
- .debug_line    0x000040f0      0x82b ./Core/Src/oled1306.o
- .debug_line    0x0000491b      0x4d5 ./Core/Src/pid.o
- .debug_line    0x00004df0      0x6d5 ./Core/Src/stm32f1xx_it.o
- .debug_line    0x000054c5      0x560 ./Core/Src/system_stm32f1xx.o
- .debug_line    0x00005a25      0x75b ./Core/Src/uart.o
- .debug_line    0x00006180      0x914 ./Core/Src/ultrasonic.o
- .debug_line    0x00006a94       0x78 ./Core/Startup/startup_stm32f103c8tx.o
+ .debug_line    0x00002514      0xcd7 ./Core/Src/main.o
+ .debug_line    0x000031eb      0x76e ./Core/Src/motor.o
+ .debug_line    0x00003959      0x79e ./Core/Src/mpu6500.o
+ .debug_line    0x000040f7      0x82b ./Core/Src/oled1306.o
+ .debug_line    0x00004922      0x4d5 ./Core/Src/pid.o
+ .debug_line    0x00004df7      0x6d5 ./Core/Src/stm32f1xx_it.o
+ .debug_line    0x000054cc      0x560 ./Core/Src/system_stm32f1xx.o
+ .debug_line    0x00005a2c      0x75b ./Core/Src/uart.o
+ .debug_line    0x00006187      0x9ae ./Core/Src/ultrasonic.o
+ .debug_line    0x00006b35       0x78 ./Core/Startup/startup_stm32f103c8tx.o
 
-.debug_str      0x00000000    0x59183
- .debug_str     0x00000000    0x59183 ./Core/Src/delay.o
+.debug_str      0x00000000    0x591b8
+ .debug_str     0x00000000    0x591b8 ./Core/Src/delay.o
                               0x589e6 (size before relaxing)
- .debug_str     0x00059183    0x5475c ./Core/Src/encoder.o
- .debug_str     0x00059183    0x58642 ./Core/Src/hc05.o
- .debug_str     0x00059183    0x58643 ./Core/Src/i2c.o
- .debug_str     0x00059183    0x58588 ./Core/Src/io_device.o
- .debug_str     0x00059183    0x58af7 ./Core/Src/main.o
- .debug_str     0x00059183    0x585c8 ./Core/Src/motor.o
- .debug_str     0x00059183    0x5862b ./Core/Src/mpu6500.o
- .debug_str     0x00059183    0x58664 ./Core/Src/oled1306.o
- .debug_str     0x00059183     0x3de3 ./Core/Src/pid.o
- .debug_str     0x00059183    0x5857d ./Core/Src/stm32f1xx_it.o
- .debug_str     0x00059183    0x54762 ./Core/Src/system_stm32f1xx.o
- .debug_str     0x00059183    0x5894c ./Core/Src/uart.o
- .debug_str     0x00059183    0x58a95 ./Core/Src/ultrasonic.o
- .debug_str     0x00059183       0x7c ./Core/Startup/startup_stm32f103c8tx.o
+ .debug_str     0x000591b8    0x5475c ./Core/Src/encoder.o
+ .debug_str     0x000591b8    0x58642 ./Core/Src/hc05.o
+ .debug_str     0x000591b8    0x58643 ./Core/Src/i2c.o
+ .debug_str     0x000591b8    0x58588 ./Core/Src/io_device.o
+ .debug_str     0x000591b8    0x58af7 ./Core/Src/main.o
+ .debug_str     0x000591b8    0x585c8 ./Core/Src/motor.o
+ .debug_str     0x000591b8    0x5862b ./Core/Src/mpu6500.o
+ .debug_str     0x000591b8    0x58664 ./Core/Src/oled1306.o
+ .debug_str     0x000591b8     0x3de3 ./Core/Src/pid.o
+ .debug_str     0x000591b8    0x5857d ./Core/Src/stm32f1xx_it.o
+ .debug_str     0x000591b8    0x54762 ./Core/Src/system_stm32f1xx.o
+ .debug_str     0x000591b8    0x5894c ./Core/Src/uart.o
+ .debug_str     0x000591b8    0x58aca ./Core/Src/ultrasonic.o
+ .debug_str     0x000591b8       0x7c ./Core/Startup/startup_stm32f103c8tx.o
 
 .comment        0x00000000       0x43
  .comment       0x00000000       0x43 ./Core/Src/delay.o

@@ -29,10 +29,6 @@ uint8_t MPU6500_Init(void)
         data = (1<<0) | (1<<1) | (1<<2);
         I2C2_Mem_Write(MPU_ADDR, 0x19, &data, 1);
 
-        // Gia tốc +-2g (Thanh ghi 0x1C)
-        data = 0;
-        I2C2_Mem_Write(MPU_ADDR, 0x1C, &data, 1);
-
         // Gyro +-250 độ/s (Thanh ghi 0x1B)
         data = 0;
         I2C2_Mem_Write(MPU_ADDR, 0x1B, &data, 1);

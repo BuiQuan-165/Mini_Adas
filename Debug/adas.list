@@ -3286,8 +3286,8 @@ int main(void)
  8001a3c:	6c78      	ldr	r0, [r7, #68]	@ 0x44
  8001a3e:	f000 f8f3 	bl	8001c28 <motor_drive>
 
-							// Đạt góc 88 độ hoặc kẹt quá 1500ms thì phải ngắt!
-							if (current_yaw >= 83.0f || (millis() - turn_start_time > 1500))
+							// Đạt góc 81 độ hoặc kẹt quá 1500ms thì phải ngắt!
+							if (current_yaw >= 81.0f || (millis() - turn_start_time > 1500))
  8001a42:	4945      	ldr	r1, [pc, #276]	@ (8001b58 <main+0x788>)
  8001a44:	6ab8      	ldr	r0, [r7, #40]	@ 0x28
  8001a46:	f7fe fe41 	bl	80006cc <__aeabi_fcmpge>
@@ -3456,7 +3456,7 @@ int main(void)
  8001b4c:	2000000c 	.word	0x2000000c
  8001b50:	20000088 	.word	0x20000088
  8001b54:	42700000 	.word	0x42700000
- 8001b58:	42a60000 	.word	0x42a60000
+ 8001b58:	42a20000 	.word	0x42a20000
  8001b5c:	20000080 	.word	0x20000080
  8001b60:	20000048 	.word	0x20000048
  8001b64:	2000005c 	.word	0x2000005c

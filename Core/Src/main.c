@@ -13,9 +13,8 @@
 #include <math.h>
 #include <stdlib.h>
 
+// Có vật cản sát mặt và cấm đo khoảng cách
 extern volatile uint8_t emergency_brake_flag;
-
-// Nếu muốn như cũ bị lỗi Build: Xóa dòng extern này đi.
 extern volatile uint8_t is_blind;
 
 // Biến quản lý thời gian di chuyển
@@ -195,7 +194,7 @@ int main(void)
                         safe_cooldown_timer = millis();
                     }
 
-                    // ƯU tiên 1: Kẹt 3 mặt -> lùi
+                    // Ưu tiên 1: Kẹt 3 mặt -> lùi
                     if (danger_l && danger_r && danger_f && allow_turn)
                     {
                         state = 1;
@@ -205,7 +204,6 @@ int main(void)
                         alley_clear_flag = 0;
 
                         // Reset PID và ép góc về 0 ngay trước khi lùi để xe lùi thẳng tắp.
-                        // Nếu muốn như cũ bị lùi vòng cung: Bôi đen xóa 3 dòng dưới đây đi.
                         PID_Reset(&yaw_pid);
                         yawAngle = 0.0f;
                         yaw_pid.setpoint = 0.0f;
@@ -337,8 +335,8 @@ int main(void)
 							if (turn_dir == 1) motor_drive(-current_speed, current_speed);
 							else motor_drive(current_speed, -current_speed);
 
-							// Đạt góc 88 độ hoặc kẹt quá 1500ms thì phải ngắt!
-							if (current_yaw >= 83.0f || (millis() - turn_start_time > 1500))
+							// Đạt góc 81 độ hoặc kẹt quá 1500ms thì phải ngắt
+							if (current_yaw >= 81.0f || (millis() - turn_start_time > 1500))
 							{
 								motor_stop();
 								break;
